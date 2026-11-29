@@ -25,8 +25,9 @@
     "2026-11-23": "2026-11-26T22:14:05+00:00",
     "2026-11-24": "2026-11-27T22:14:12+00:00",
     "2026-11-25": "2026-11-28T22:14:44+00:00",
-    "2026-11-26": "2026-11-28T22:14:44+00:00",
-    "2026-11-27": "2026-11-28T22:14:44+00:00"
+    "2026-11-26": "2026-11-29T22:14:02+00:00",
+    "2026-11-27": "2026-11-29T22:14:02+00:00",
+    "2026-11-28": "2026-11-29T22:14:02+00:00"
   },
   "rows": [
     {
@@ -1507,15 +1508,6 @@
     },
     {
       "date": "2026-11-25",
-      "engagedSessions": 9,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 14,
-      "totalUsers": 13
-    },
-    {
-      "date": "2026-11-25",
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/accounting",
@@ -1525,20 +1517,29 @@
     },
     {
       "date": "2026-11-25",
-      "engagedSessions": 1,
+      "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "/audit",
+      "landingPage": "/insights/growth-shows-up-in-the-details",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 2,
+      "sessions": 3,
       "totalUsers": 2
     },
     {
       "date": "2026-11-25",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "/insights/growth-shows-up-in-the-details",
+      "landingPage": "/tax",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 3,
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-11-25",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/audit",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
       "totalUsers": 2
     },
     {
@@ -1570,12 +1571,12 @@
     },
     {
       "date": "2026-11-25",
-      "engagedSessions": 0,
+      "engagedSessions": 9,
       "keyEvents": 0,
-      "landingPage": "/tax",
+      "landingPage": "/",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 2,
-      "totalUsers": 2
+      "sessions": 14,
+      "totalUsers": 13
     },
     {
       "date": "2026-11-26",
@@ -1691,6 +1692,24 @@
       "keyEvents": 0,
       "landingPage": "/tax",
       "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-11-28",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 5,
+      "totalUsers": 5
+    },
+    {
+      "date": "2026-11-28",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 1,
       "totalUsers": 1
     }
