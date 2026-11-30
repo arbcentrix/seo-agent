@@ -23,9 +23,10 @@
     "2026-11-21": "2026-11-27T22:14:10+00:00",
     "2026-11-22": "2026-11-28T22:14:43+00:00",
     "2026-11-23": "2026-11-29T22:44:39+00:00",
-    "2026-11-24": "2026-11-29T22:44:39+00:00",
-    "2026-11-25": "2026-11-29T22:44:39+00:00",
-    "2026-11-26": "2026-11-29T22:44:39+00:00"
+    "2026-11-24": "2026-11-30T22:14:20+00:00",
+    "2026-11-25": "2026-11-30T22:14:20+00:00",
+    "2026-11-26": "2026-11-30T22:14:20+00:00",
+    "2026-11-27": "2026-11-30T22:14:20+00:00"
   },
   "rows": [
     {
@@ -2101,6 +2102,86 @@
       "query": "arbcentrix"
     },
     {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 43,
+      "query": "arbnerfg"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 5,
+      "query": "absentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "hiring accountant"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 2,
+      "query": "savya financial center hiring"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
       "clicks": 1,
       "date": "2026-11-01",
       "impressions": 1,
@@ -2305,86 +2386,6 @@
       "date": "2026-11-18",
       "impressions": 2,
       "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 5,
-      "query": "absentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 43,
-      "query": "arbnerfg"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/about",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/careers",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 1,
-      "query": "hiring accountant"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 2,
-      "query": "savya financial center hiring"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/locations",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/loss-prevention",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/recruitment-and-onboarding",
       "position": 1,
       "query": "arbcentrix"
     },
@@ -2675,6 +2676,70 @@
       "page": "https://arbcentrix.com/recruitment-and-onboarding",
       "position": 1,
       "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 5,
+      "query": "absentrix"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 4,
+      "query": "savya financial center hiring"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix corp"
     },
     {
       "clicks": 3,

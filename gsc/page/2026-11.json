@@ -23,9 +23,10 @@
     "2026-11-21": "2026-11-27T22:14:10+00:00",
     "2026-11-22": "2026-11-28T22:14:43+00:00",
     "2026-11-23": "2026-11-29T22:44:39+00:00",
-    "2026-11-24": "2026-11-29T22:44:39+00:00",
-    "2026-11-25": "2026-11-29T22:44:39+00:00",
-    "2026-11-26": "2026-11-29T22:44:39+00:00"
+    "2026-11-24": "2026-11-30T22:14:20+00:00",
+    "2026-11-25": "2026-11-30T22:14:20+00:00",
+    "2026-11-26": "2026-11-30T22:14:20+00:00",
+    "2026-11-27": "2026-11-30T22:14:20+00:00"
   },
   "rows": [
     {
@@ -1968,6 +1969,76 @@
       "position": 1
     },
     {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/maan-sacdalan",
+      "position": 4
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/tax",
+      "position": 3
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 11,
+      "page": "https://arbcentrix.com/careers",
+      "position": 2.09
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 15,
+      "page": "https://arbcentrix.com/",
+      "position": 6.73
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/remote-auditor",
+      "position": 8
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-23",
+      "impressions": 6,
+      "page": "https://arbcentrix.com/about",
+      "position": 1.67
+    },
+    {
       "clicks": 1,
       "date": "2026-11-01",
       "impressions": 3,
@@ -2157,6 +2228,13 @@
       "position": 7.4
     },
     {
+      "clicks": 1,
+      "date": "2026-11-23",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/operations-specialist",
+      "position": 5
+    },
+    {
       "clicks": 2,
       "date": "2026-11-03",
       "impressions": 10,
@@ -2218,83 +2296,6 @@
       "impressions": 8,
       "page": "https://arbcentrix.com/careers",
       "position": 2.62
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 15,
-      "page": "https://arbcentrix.com/",
-      "position": 6.73
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 6,
-      "page": "https://arbcentrix.com/about",
-      "position": 1.67
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 11,
-      "page": "https://arbcentrix.com/careers",
-      "position": 2.09
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/locations",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/loss-prevention",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/maan-sacdalan",
-      "position": 4
-    },
-    {
-      "clicks": 1,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/operations-specialist",
-      "position": 5
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 4,
-      "page": "https://arbcentrix.com/recruitment-and-onboarding",
-      "position": 5
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/remote-auditor",
-      "position": 8
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/tax",
-      "position": 3
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/ystevie-ty",
-      "position": 1
     },
     {
       "clicks": 3,
@@ -2533,6 +2534,69 @@
       "impressions": 6,
       "page": "https://arbcentrix.com/ystevie-ty",
       "position": 3.17
+    },
+    {
+      "clicks": 2,
+      "date": "2026-11-27",
+      "impressions": 9,
+      "page": "https://arbcentrix.com/",
+      "position": 3.11
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/about",
+      "position": 2.6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 6,
+      "page": "https://arbcentrix.com/careers",
+      "position": 3.17
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/insights",
+      "position": 7
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1.4
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1.33
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 11
     },
     {
       "clicks": 3,
