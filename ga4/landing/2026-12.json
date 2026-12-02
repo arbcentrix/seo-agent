@@ -1,13 +1,13 @@
 {
   "days": {
-    "2026-12-01": "2026-12-02T22:14:44+00:00"
+    "2026-12-01": "2026-12-02T23:44:43+00:00"
   },
   "rows": [
     {
       "date": "2026-12-01",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "",
+      "landingPage": "(not set)",
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
@@ -16,7 +16,7 @@
       "date": "2026-12-01",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "",
+      "landingPage": "(not set)",
       "sessionDefaultChannelGroup": "Referral",
       "sessions": 1,
       "totalUsers": 1
@@ -32,7 +32,7 @@
     },
     {
       "date": "2026-12-01",
-      "engagedSessions": 2,
+      "engagedSessions": 3,
       "keyEvents": 0,
       "landingPage": "/",
       "sessionDefaultChannelGroup": "Organic Search",
@@ -63,15 +63,6 @@
       "keyEvents": 0,
       "landingPage": "/locations",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-01",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/services",
-      "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 1,
       "totalUsers": 1
     },

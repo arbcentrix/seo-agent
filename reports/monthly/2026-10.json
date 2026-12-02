@@ -278,7 +278,7 @@
       ]
     }
   ],
-  "generated_at": "2026-11-23T23:01:32+00:00",
+  "generated_at": "2026-12-02T23:44:44+00:00",
   "history": {
     "by_month": {
       "2026-10": {
@@ -287,13 +287,18 @@
         "runs": 70
       },
       "2026-11": {
-        "alerts_new": 2,
-        "alerts_resolved": 2,
+        "alerts_new": 51,
+        "alerts_resolved": 6,
         "errors": 28,
-        "runs": 174
+        "runs": 225
+      },
+      "2026-12": {
+        "alerts_new": 0,
+        "errors": 0,
+        "runs": 14
       }
     },
-    "open_alerts": 2
+    "open_alerts": 47
   },
   "months": {
     "available": [
@@ -2629,340 +2634,340 @@
   },
   "psi": {
     "first": "2026-10-22",
-    "latest": "2026-11-19",
+    "latest": "2026-11-26",
     "pages": {
       "https://arbcentrix.com/about|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1346,
-          "latest": 1364
+          "latest": 1135
         },
         "performance": {
           "first": 87,
-          "latest": 85
+          "latest": 88
         }
       },
       "https://arbcentrix.com/about|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 7356,
-          "latest": 6412
+          "latest": 6410
         },
         "performance": {
           "first": 53,
-          "latest": 59
+          "latest": 71
         }
       },
       "https://arbcentrix.com/accounting|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1882,
-          "latest": 1320
+          "latest": 1382
         },
         "performance": {
           "first": 62,
-          "latest": 71
+          "latest": 95
         }
       },
       "https://arbcentrix.com/accounting|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 7314,
-          "latest": 6986
+          "latest": 10688
         },
         "performance": {
           "first": 72,
-          "latest": 59
+          "latest": 61
         }
       },
       "https://arbcentrix.com/audit|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1810,
-          "latest": 1264
+          "latest": 1361
         },
         "performance": {
           "first": 92,
-          "latest": 94
+          "latest": 96
         }
       },
       "https://arbcentrix.com/audit|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 10869,
-          "latest": 5802
+          "latest": 6834
         },
         "performance": {
           "first": 57,
-          "latest": 75
+          "latest": 57
         }
       },
       "https://arbcentrix.com/case-study|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1230,
-          "latest": 2176
+          "latest": 1135
         },
         "performance": {
           "first": 94,
-          "latest": 89
+          "latest": 91
         }
       },
       "https://arbcentrix.com/case-study|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 5153,
-          "latest": 7070
+          "latest": 6250
         },
         "performance": {
           "first": 74,
-          "latest": 73
+          "latest": 72
         }
       },
       "https://arbcentrix.com/contact|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 2040,
-          "latest": 1730
+          "latest": 1745
         },
         "performance": {
           "first": 89,
-          "latest": 93
+          "latest": 92
         }
       },
       "https://arbcentrix.com/contact|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 9312,
-          "latest": 8350
+          "latest": 8208
         },
         "performance": {
           "first": 69,
-          "latest": 74
+          "latest": 76
         }
       },
       "https://arbcentrix.com/customer-care|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1623,
-          "latest": 1147
+          "latest": 1176
         },
         "performance": {
           "first": 92,
-          "latest": 97
+          "latest": 98
         }
       },
       "https://arbcentrix.com/customer-care|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 5772,
-          "latest": 5337
+          "latest": 8461
         },
         "performance": {
           "first": 70,
-          "latest": 79
+          "latest": 74
         }
       },
       "https://arbcentrix.com/digital-transformation|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1772,
-          "latest": 1323
+          "latest": 1532
         },
         "performance": {
           "first": 80,
-          "latest": 89
+          "latest": 93
         }
       },
       "https://arbcentrix.com/digital-transformation|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 7168,
-          "latest": 6675
+          "latest": 6616
         },
         "performance": {
           "first": 65,
-          "latest": 76
+          "latest": 75
         }
       },
       "https://arbcentrix.com/go-to-market-strategy-and-business-development|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1616,
-          "latest": 1155
+          "latest": 1225
         },
         "performance": {
           "first": 84,
-          "latest": 96
+          "latest": 91
         }
       },
       "https://arbcentrix.com/go-to-market-strategy-and-business-development|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 6218,
-          "latest": 5764
+          "latest": 7765
         },
         "performance": {
           "first": 66,
-          "latest": 78
+          "latest": 75
         }
       },
       "https://arbcentrix.com/insights|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1284,
-          "latest": 1262
+          "latest": 1095
         },
         "performance": {
           "first": 96,
-          "latest": 95
+          "latest": 97
         }
       },
       "https://arbcentrix.com/insights|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 5543,
-          "latest": 4130
+          "latest": 4965
         },
         "performance": {
           "first": 78,
-          "latest": 87
+          "latest": 82
         }
       },
       "https://arbcentrix.com/order-fulfillment-management|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1505,
-          "latest": 1468
+          "latest": 1115
         },
         "performance": {
           "first": 94,
-          "latest": 94
+          "latest": 98
         }
       },
       "https://arbcentrix.com/order-fulfillment-management|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 6606,
-          "latest": 10997
+          "latest": 10382
         },
         "performance": {
           "first": 68,
-          "latest": 69
+          "latest": 60
         }
       },
       "https://arbcentrix.com/property-management|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1506,
-          "latest": 1156
+          "latest": 1134
         },
         "performance": {
           "first": 95,
-          "latest": 91
+          "latest": 95
         }
       },
       "https://arbcentrix.com/property-management|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 5541,
-          "latest": 5897
+          "latest": 5407
         },
         "performance": {
           "first": 73,
-          "latest": 78
+          "latest": 79
         }
       },
       "https://arbcentrix.com/recruitment-and-onboarding|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1545,
-          "latest": 1205
+          "latest": 1442
         },
         "performance": {
           "first": 76,
-          "latest": 95
+          "latest": 93
         }
       },
       "https://arbcentrix.com/recruitment-and-onboarding|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 5431,
-          "latest": 5716
+          "latest": 7547
         },
         "performance": {
           "first": 77,
-          "latest": 73
+          "latest": 75
         }
       },
       "https://arbcentrix.com/services|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1032,
-          "latest": 1442
+          "latest": 1384
         },
         "performance": {
           "first": 98,
-          "latest": 95
+          "latest": 94
         }
       },
       "https://arbcentrix.com/services|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 4715,
-          "latest": 5907
+          "latest": 6562
         },
         "performance": {
           "first": 76,
-          "latest": 70
+          "latest": 77
         }
       },
       "https://arbcentrix.com/tax|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1807,
-          "latest": 1398
+          "latest": 1358
         },
         "performance": {
           "first": 86,
-          "latest": 95
+          "latest": 75
         }
       },
       "https://arbcentrix.com/tax|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 7616,
-          "latest": 7297
+          "latest": 7013
         },
         "performance": {
           "first": 68,
-          "latest": 61
+          "latest": 72
         }
       },
       "https://arbcentrix.com/|desktop": {
         "field": null,
         "lcp_ms": {
           "first": 1689,
-          "latest": 1452
+          "latest": 1501
         },
         "performance": {
           "first": 92,
-          "latest": 63
+          "latest": 78
         }
       },
       "https://arbcentrix.com/|mobile": {
         "field": null,
         "lcp_ms": {
           "first": 6835,
-          "latest": 7544
+          "latest": 7674
         },
         "performance": {
           "first": 69,
-          "latest": 65
+          "latest": 50
         }
       }
     },
-    "runs": 5
+    "runs": 6
   },
   "queries": {
     "non_branded_three_month": [
@@ -6373,47 +6378,47 @@
     }
   ],
   "runs": {
-    "since": "2026-10-24T23:01:32+00:00",
+    "since": "2026-11-02T23:44:44+00:00",
     "suspicious": [],
     "tasks": {
       "daily": {
-        "errors": 27,
+        "errors": 20,
         "expected": 30,
-        "last_run": "2026-11-23T22:56:12+00:00",
+        "last_run": "2026-12-02T22:16:31+00:00",
         "missing": 0,
         "not_closed": 0,
-        "ok": 6,
-        "runs": 33,
+        "ok": 14,
+        "runs": 34,
         "task": "SEO daily watch"
       },
       "monthly": {
         "errors": 1,
         "expected": null,
-        "last_run": "2026-11-02T23:44:51+00:00",
+        "last_run": "2026-11-23T23:01:33+00:00",
         "missing": null,
         "not_closed": 0,
-        "ok": 0,
-        "runs": 1,
+        "ok": 1,
+        "runs": 2,
         "task": "SEO monthly report"
       },
       "watch": {
-        "errors": 3,
+        "errors": 1,
         "expected": 180,
-        "last_run": "2026-11-23T20:28:25+00:00",
-        "missing": 1,
+        "last_run": "2026-12-02T20:28:32+00:00",
+        "missing": 3,
         "not_closed": 0,
         "ok": 176,
-        "runs": 179,
+        "runs": 177,
         "task": "SEO publish watch"
       },
       "weekly": {
-        "errors": 5,
+        "errors": 3,
         "expected": 4,
-        "last_run": "2026-11-22T22:44:14+00:00",
+        "last_run": "2026-11-29T22:44:42+00:00",
         "missing": 0,
         "not_closed": 0,
-        "ok": 1,
-        "runs": 6,
+        "ok": 2,
+        "runs": 5,
         "task": "SEO weekly report"
       }
     }
