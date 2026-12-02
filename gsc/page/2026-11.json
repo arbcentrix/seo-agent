@@ -25,9 +25,10 @@
     "2026-11-23": "2026-11-29T22:44:39+00:00",
     "2026-11-24": "2026-11-30T22:14:20+00:00",
     "2026-11-25": "2026-12-01T22:14:28+00:00",
-    "2026-11-26": "2026-12-01T22:14:28+00:00",
-    "2026-11-27": "2026-12-01T22:14:28+00:00",
-    "2026-11-28": "2026-12-01T22:14:28+00:00"
+    "2026-11-26": "2026-12-02T22:14:42+00:00",
+    "2026-11-27": "2026-12-02T22:14:42+00:00",
+    "2026-11-28": "2026-12-02T22:14:42+00:00",
+    "2026-11-29": "2026-12-02T22:14:42+00:00"
   },
   "rows": [
     {
@@ -2117,6 +2118,55 @@
       "position": 1.83
     },
     {
+      "clicks": 0,
+      "date": "2026-11-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 4
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 10
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-25",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/careers",
+      "position": 4
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-25",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/insights",
+      "position": 6.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-25",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 8.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-25",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/about",
+      "position": 2.2
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-25",
+      "impressions": 6,
+      "page": "https://arbcentrix.com/",
+      "position": 9.5
+    },
+    {
       "clicks": 1,
       "date": "2026-11-01",
       "impressions": 3,
@@ -2320,6 +2370,13 @@
       "position": 2
     },
     {
+      "clicks": 1,
+      "date": "2026-11-25",
+      "impressions": 6,
+      "page": "https://arbcentrix.com/locations",
+      "position": 2.5
+    },
+    {
       "clicks": 2,
       "date": "2026-11-03",
       "impressions": 10,
@@ -2381,62 +2438,6 @@
       "impressions": 8,
       "page": "https://arbcentrix.com/careers",
       "position": 2.62
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-25",
-      "impressions": 6,
-      "page": "https://arbcentrix.com/",
-      "position": 9.5
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-25",
-      "impressions": 5,
-      "page": "https://arbcentrix.com/about",
-      "position": 2.2
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-25",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/careers",
-      "position": 4
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/digital-transformation",
-      "position": 4
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-25",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/insights",
-      "position": 6.5
-    },
-    {
-      "clicks": 1,
-      "date": "2026-11-25",
-      "impressions": 6,
-      "page": "https://arbcentrix.com/locations",
-      "position": 2.5
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/recruitment-and-onboarding",
-      "position": 10
-    },
-    {
-      "clicks": 0,
-      "date": "2026-11-25",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/ystevie-ty",
-      "position": 8.5
     },
     {
       "clicks": 1,
@@ -2633,6 +2634,55 @@
       "impressions": 1,
       "page": "https://arbcentrix.com/tax",
       "position": 28
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/about",
+      "position": 17.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 3
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 10
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/tax",
+      "position": 7.67
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 3
     },
     {
       "clicks": 3,

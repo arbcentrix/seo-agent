@@ -28,8 +28,8 @@
     "2026-11-26": "2026-11-29T22:44:40+00:00",
     "2026-11-27": "2026-11-30T22:14:22+00:00",
     "2026-11-28": "2026-12-01T22:14:30+00:00",
-    "2026-11-29": "2026-12-01T22:14:30+00:00",
-    "2026-11-30": "2026-12-01T22:14:30+00:00"
+    "2026-11-29": "2026-12-02T22:14:44+00:00",
+    "2026-11-30": "2026-12-02T22:14:44+00:00"
   },
   "rows": [
     {
@@ -1699,21 +1699,21 @@
     },
     {
       "date": "2026-11-28",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 5,
-      "totalUsers": 5
-    },
-    {
-      "date": "2026-11-28",
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/",
       "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "2026-11-28",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 5,
+      "totalUsers": 5
     },
     {
       "date": "2026-11-29",
@@ -1773,7 +1773,7 @@
       "date": "2026-11-30",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "",
+      "landingPage": "(not set)",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 3,
       "totalUsers": 3
@@ -1782,7 +1782,7 @@
       "date": "2026-11-30",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "",
+      "landingPage": "(not set)",
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
@@ -1791,17 +1791,8 @@
       "date": "2026-11-30",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "",
+      "landingPage": "(not set)",
       "sessionDefaultChannelGroup": "Referral",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-11-30",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "",
-      "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 1,
       "totalUsers": 1
     },
@@ -1856,15 +1847,6 @@
       "keyEvents": 0,
       "landingPage": "/insights",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-11-30",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/insights",
-      "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 1,
       "totalUsers": 1
     },
