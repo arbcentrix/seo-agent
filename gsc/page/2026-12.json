@@ -1,0 +1,112 @@
+{
+  "days": {
+    "2026-12-01": "2026-12-04T22:13:42+00:00"
+  },
+  "rows": [
+    {
+      "clicks": 1,
+      "date": "2026-12-01",
+      "impressions": 13,
+      "page": "https://arbcentrix.com/",
+      "position": 22.69
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 11,
+      "page": "https://arbcentrix.com/about",
+      "position": 18.55
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/accounting-services",
+      "position": 7
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-01",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/careers",
+      "position": 7
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 22
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 41
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+      "position": 50.5
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-01",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/kevin-mairs",
+      "position": 1.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 12,
+      "page": "https://arbcentrix.com/locations",
+      "position": 31
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 13.25
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/maan-sacdalan",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 12.6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/tax",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/trust-center",
+      "position": 39
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 2
+    }
+  ]
+}
