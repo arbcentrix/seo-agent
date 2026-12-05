@@ -1,6 +1,7 @@
 {
   "days": {
-    "2026-12-01": "2026-12-04T22:13:42+00:00"
+    "2026-12-01": "2026-12-05T22:13:30+00:00",
+    "2026-12-02": "2026-12-05T22:13:30+00:00"
   },
   "rows": [
     {
@@ -89,6 +90,126 @@
       "impressions": 1,
       "page": "https://arbcentrix.com/ystevie-ty",
       "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/",
+      "position": 32.2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 53,
+      "query": "arbnerfg"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/about",
+      "position": 9,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/careers",
+      "position": 3.5,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 37.5,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/locations",
+      "position": 18,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/maan-sacdalan",
+      "position": 8,
+      "query": "maan bautista"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
       "query": "arbcentrix philippines"
     }
   ]

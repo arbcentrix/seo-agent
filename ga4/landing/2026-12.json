@@ -1,8 +1,9 @@
 {
   "days": {
     "2026-12-01": "2026-12-04T22:13:44+00:00",
-    "2026-12-02": "2026-12-04T22:13:44+00:00",
-    "2026-12-03": "2026-12-04T22:13:44+00:00"
+    "2026-12-02": "2026-12-05T22:13:31+00:00",
+    "2026-12-03": "2026-12-05T22:13:31+00:00",
+    "2026-12-04": "2026-12-05T22:13:31+00:00"
   },
   "rows": [
     {
@@ -20,33 +21,6 @@
       "keyEvents": 0,
       "landingPage": "(not set)",
       "sessionDefaultChannelGroup": "Referral",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-01",
-      "engagedSessions": 5,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 6,
-      "totalUsers": 6
-    },
-    {
-      "date": "2026-12-01",
-      "engagedSessions": 3,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 3,
-      "totalUsers": 2
-    },
-    {
-      "date": "2026-12-01",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/careers",
-      "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
     },
@@ -76,6 +50,33 @@
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "2026-12-01",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-01",
+      "engagedSessions": 3,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 3,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-01",
+      "engagedSessions": 5,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 6,
+      "totalUsers": 6
     },
     {
       "date": "2026-12-02",
@@ -189,15 +190,6 @@
       "date": "2026-12-03",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "/case-study",
-      "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-03",
-      "engagedSessions": 0,
-      "keyEvents": 0,
       "landingPage": "/case-study/business-case-scalable-back-office-optimization-for-u-s-based-telecom-retailer",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
@@ -217,6 +209,42 @@
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-04",
+      "engagedSessions": 3,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 5,
+      "totalUsers": 5
+    },
+    {
+      "date": "2026-12-04",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-04",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/insights/client-experience-upgrade",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-04",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/operations-specialist",
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
