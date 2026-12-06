@@ -2,8 +2,9 @@
   "days": {
     "2026-12-01": "2026-12-04T22:13:44+00:00",
     "2026-12-02": "2026-12-05T22:13:31+00:00",
-    "2026-12-03": "2026-12-05T22:13:31+00:00",
-    "2026-12-04": "2026-12-05T22:13:31+00:00"
+    "2026-12-03": "2026-12-06T22:13:33+00:00",
+    "2026-12-04": "2026-12-06T22:13:33+00:00",
+    "2026-12-05": "2026-12-06T22:13:33+00:00"
   },
   "rows": [
     {
@@ -89,6 +90,24 @@
     },
     {
       "date": "2026-12-02",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-02",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/trust-center",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-02",
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/",
@@ -119,24 +138,6 @@
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/about",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-02",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/careers",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-02",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/trust-center",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
@@ -246,6 +247,42 @@
       "keyEvents": 0,
       "landingPage": "/operations-specialist",
       "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-05",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 6,
+      "totalUsers": 6
+    },
+    {
+      "date": "2026-12-05",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/insights/growth-shows-up-in-the-details",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-05",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/insights/growth-shows-up-in-the-details",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-05",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/tax",
+      "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
     }
