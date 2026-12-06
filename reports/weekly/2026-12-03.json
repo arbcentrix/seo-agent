@@ -1,0 +1,3493 @@
+{
+  "candidates": [
+    {
+      "evidence": {
+        "examples": {
+          "https://www.arbcentrix.com/": {
+            "canonicals": [
+              "https://arbcentrix.com/"
+            ]
+          },
+          "https://www.arbcentrix.com/about": {
+            "canonicals": [
+              "https://arbcentrix.com/about"
+            ]
+          },
+          "https://www.arbcentrix.com/accounting": {
+            "canonicals": [
+              "https://arbcentrix.com/accounting"
+            ]
+          },
+          "https://www.arbcentrix.com/audit": {
+            "canonicals": [
+              "https://arbcentrix.com/audit"
+            ]
+          },
+          "https://www.arbcentrix.com/careers": {
+            "canonicals": [
+              "https://arbcentrix.com/careers"
+            ]
+          }
+        },
+        "pages": 21
+      },
+      "id": "crawl_canonical_changed:canonical_changed",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "canonical_changed: 21 page(s)",
+      "type": "crawl_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/",
+        "https://www.arbcentrix.com/about",
+        "https://www.arbcentrix.com/accounting",
+        "https://www.arbcentrix.com/audit",
+        "https://www.arbcentrix.com/careers",
+        "https://www.arbcentrix.com/contact",
+        "https://www.arbcentrix.com/customer-care",
+        "https://www.arbcentrix.com/digital-transformation",
+        "https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+        "https://www.arbcentrix.com/kevin-mairs",
+        "https://www.arbcentrix.com/locations",
+        "https://www.arbcentrix.com/maan-sacdalan",
+        "https://www.arbcentrix.com/order-fulfillment-management",
+        "https://www.arbcentrix.com/privacy-policy",
+        "https://www.arbcentrix.com/property-management",
+        "https://www.arbcentrix.com/recruitment-and-onboarding",
+        "https://www.arbcentrix.com/services",
+        "https://www.arbcentrix.com/tax",
+        "https://www.arbcentrix.com/terms",
+        "https://www.arbcentrix.com/trust-center",
+        "https://www.arbcentrix.com/ystevie-ty"
+      ]
+    },
+    {
+      "evidence": {
+        "examples": {
+          "https://arbcentrix.com/kevin-mairs": {
+            "h1": []
+          },
+          "https://arbcentrix.com/maan-sacdalan": {
+            "h1": []
+          },
+          "https://arbcentrix.com/newsletter": {
+            "h1": []
+          },
+          "https://arbcentrix.com/ystevie-ty": {
+            "h1": []
+          },
+          "https://www.arbcentrix.com/kevin-mairs": {
+            "h1": []
+          }
+        },
+        "pages": 7
+      },
+      "id": "crawl_h1_missing:h1_missing",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "medium",
+      "title": "h1_missing: 7 page(s)",
+      "type": "crawl_h1_missing",
+      "urls": [
+        "https://arbcentrix.com/kevin-mairs",
+        "https://arbcentrix.com/maan-sacdalan",
+        "https://arbcentrix.com/newsletter",
+        "https://arbcentrix.com/ystevie-ty",
+        "https://www.arbcentrix.com/kevin-mairs",
+        "https://www.arbcentrix.com/maan-sacdalan",
+        "https://www.arbcentrix.com/ystevie-ty"
+      ]
+    },
+    {
+      "evidence": {
+        "examples": {
+          "https://arbcentrix.com/": {
+            "h1": [
+              "Scale your operations without disruption",
+              "We don't provide support. We enable operations",
+              "The Difference",
+              "Explore Our Solutions",
+              "This is how we operate when we work with you"
+            ],
+            "h1_count": 10
+          },
+          "https://arbcentrix.com/about": {
+            "h1": [
+              "About Us",
+              "Explore Our Solutions",
+              "Our Team"
+            ],
+            "h1_count": 3
+          },
+          "https://arbcentrix.com/accounting": {
+            "h1": [
+              "Let's Extend Your Accounting Team",
+              "The Challenge",
+              "How We Operate Within Your Operations:",
+              "High Impact Roles for US Businesses",
+              "How This is Executed:"
+            ],
+            "h1_count": 6
+          },
+          "https://arbcentrix.com/accounting-services": {
+            "h1": [
+              "The Challenge",
+              "How We Operate Within Your Operations:"
+            ],
+            "h1_count": 2
+          },
+          "https://arbcentrix.com/audit": {
+            "h1": [
+              "Let's Extend Your Audit Team",
+              "The Challenge",
+              "How We Operate Within Your Operations:",
+              "High Impact Roles for US Businesses",
+              "How This is Executed:"
+            ],
+            "h1_count": 6
+          }
+        },
+        "pages": 38
+      },
+      "id": "crawl_h1_multiple:h1_multiple",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "low",
+      "title": "h1_multiple: 38 page(s)",
+      "type": "crawl_h1_multiple",
+      "urls": [
+        "https://arbcentrix.com/",
+        "https://arbcentrix.com/about",
+        "https://arbcentrix.com/accounting",
+        "https://arbcentrix.com/accounting-services",
+        "https://arbcentrix.com/audit",
+        "https://arbcentrix.com/careers",
+        "https://arbcentrix.com/compliance-operations-specialist",
+        "https://arbcentrix.com/contact",
+        "https://arbcentrix.com/customer-care",
+        "https://arbcentrix.com/digital-transformation",
+        "https://arbcentrix.com/go-to-market-strategy-and-business-development",
+        "https://arbcentrix.com/growth-marketing-officer",
+        "https://arbcentrix.com/it-services",
+        "https://arbcentrix.com/locations",
+        "https://arbcentrix.com/loss-prevention",
+        "https://arbcentrix.com/order-fulfillment-management",
+        "https://arbcentrix.com/property-management",
+        "https://arbcentrix.com/recruitment-and-onboarding",
+        "https://arbcentrix.com/remote-auditor",
+        "https://arbcentrix.com/services",
+        "https://arbcentrix.com/tax",
+        "https://arbcentrix.com/trust-center",
+        "https://www.arbcentrix.com/",
+        "https://www.arbcentrix.com/about",
+        "https://www.arbcentrix.com/accounting",
+        "https://www.arbcentrix.com/audit",
+        "https://www.arbcentrix.com/careers",
+        "https://www.arbcentrix.com/contact",
+        "https://www.arbcentrix.com/customer-care",
+        "https://www.arbcentrix.com/digital-transformation",
+        "https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+        "https://www.arbcentrix.com/locations",
+        "https://www.arbcentrix.com/order-fulfillment-management",
+        "https://www.arbcentrix.com/property-management",
+        "https://www.arbcentrix.com/recruitment-and-onboarding",
+        "https://www.arbcentrix.com/services",
+        "https://www.arbcentrix.com/tax",
+        "https://www.arbcentrix.com/trust-center"
+      ]
+    },
+    {
+      "evidence": {
+        "examples": {
+          "https://www.arbcentrix.com/privacy-policy": {
+            "robots_meta": "noindex",
+            "x_robots_tag": null
+          },
+          "https://www.arbcentrix.com/terms": {
+            "robots_meta": "noindex",
+            "x_robots_tag": null
+          }
+        },
+        "pages": 2
+      },
+      "id": "crawl_noindex_added:noindex_added",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "critical",
+      "title": "noindex_added: 2 page(s)",
+      "type": "crawl_noindex_added",
+      "urls": [
+        "https://www.arbcentrix.com/privacy-policy",
+        "https://www.arbcentrix.com/terms"
+      ]
+    },
+    {
+      "evidence": {
+        "examples": {
+          "https://www.arbcentrix.com/": {
+            "linked_from_count": 21
+          },
+          "https://www.arbcentrix.com/about": {
+            "linked_from_count": 20
+          },
+          "https://www.arbcentrix.com/accounting": {
+            "linked_from_count": 3
+          },
+          "https://www.arbcentrix.com/audit": {
+            "linked_from_count": 3
+          },
+          "https://www.arbcentrix.com/careers": {
+            "linked_from_count": 20
+          }
+        },
+        "pages": 19
+      },
+      "id": "crawl_not_in_sitemap:not_in_sitemap",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "low",
+      "title": "not_in_sitemap: 19 page(s)",
+      "type": "crawl_not_in_sitemap",
+      "urls": [
+        "https://www.arbcentrix.com/",
+        "https://www.arbcentrix.com/about",
+        "https://www.arbcentrix.com/accounting",
+        "https://www.arbcentrix.com/audit",
+        "https://www.arbcentrix.com/careers",
+        "https://www.arbcentrix.com/contact",
+        "https://www.arbcentrix.com/customer-care",
+        "https://www.arbcentrix.com/digital-transformation",
+        "https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+        "https://www.arbcentrix.com/kevin-mairs",
+        "https://www.arbcentrix.com/locations",
+        "https://www.arbcentrix.com/maan-sacdalan",
+        "https://www.arbcentrix.com/order-fulfillment-management",
+        "https://www.arbcentrix.com/property-management",
+        "https://www.arbcentrix.com/recruitment-and-onboarding",
+        "https://www.arbcentrix.com/services",
+        "https://www.arbcentrix.com/tax",
+        "https://www.arbcentrix.com/trust-center",
+        "https://www.arbcentrix.com/ystevie-ty"
+      ]
+    },
+    {
+      "evidence": {
+        "examples": {
+          "https://arbcentrix.com/accounting-services": {
+            "inlinks": 0
+          },
+          "https://arbcentrix.com/case-study": {
+            "inlinks": 0
+          },
+          "https://arbcentrix.com/client-accounting-services": {
+            "inlinks": 0
+          },
+          "https://arbcentrix.com/compliance-operations-specialist": {
+            "inlinks": 0
+          },
+          "https://arbcentrix.com/growth-marketing-officer": {
+            "inlinks": 0
+          }
+        },
+        "pages": 31
+      },
+      "id": "crawl_orphan_page:orphan_page",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "medium",
+      "title": "orphan_page: 31 page(s)",
+      "type": "crawl_orphan_page",
+      "urls": [
+        "https://arbcentrix.com/accounting-services",
+        "https://arbcentrix.com/case-study",
+        "https://arbcentrix.com/client-accounting-services",
+        "https://arbcentrix.com/compliance-operations-specialist",
+        "https://arbcentrix.com/growth-marketing-officer",
+        "https://arbcentrix.com/insights",
+        "https://arbcentrix.com/insights/automation-without-anxiety",
+        "https://arbcentrix.com/insights/bridging-the-talent-gap",
+        "https://arbcentrix.com/insights/building-resilient-teams-remotely-a-strategy-guide-for-cpa-firms",
+        "https://arbcentrix.com/insights/burnout-in-the-numbers-business",
+        "https://arbcentrix.com/insights/capacity-planning",
+        "https://arbcentrix.com/insights/client-experience-upgrade",
+        "https://arbcentrix.com/insights/compliance-at-scale-offshore-teams-and-the-new-tax-law-landscape",
+        "https://arbcentrix.com/insights/data-driven-accounting",
+        "https://arbcentrix.com/insights/future-proofing-your-cpa-firm",
+        "https://arbcentrix.com/insights/how-leading-cpa-firms-stay-compliant-without-burning-out-their-teams",
+        "https://arbcentrix.com/insights/metrics-that-matter",
+        "https://arbcentrix.com/insights/offshoring-myths-debunked",
+        "https://arbcentrix.com/insights/retention-over-recruitment",
+        "https://arbcentrix.com/insights/silent-attrition",
+        "https://arbcentrix.com/insights/solving-the-capacity-crunch-a-scalable-offshore-staffing-solution-for-cpa-firms",
+        "https://arbcentrix.com/insights/the-advisory-advantage",
+        "https://arbcentrix.com/insights/the-modern-cpa-tech-stack",
+        "https://arbcentrix.com/insights/the-price-of-delay",
+        "https://arbcentrix.com/insights/what-top-cpa-firms-are-doing-differently",
+        "https://arbcentrix.com/it-services",
+        "https://arbcentrix.com/loss-prevention",
+        "https://arbcentrix.com/newsletter",
+        "https://arbcentrix.com/onboarding-specialist",
+        "https://arbcentrix.com/operations-specialist",
+        "https://arbcentrix.com/remote-auditor"
+      ]
+    },
+    {
+      "evidence": {
+        "examples": {
+          "https://arbcentrix.com/case-study": {
+            "min_words": 300,
+            "word_count": 248
+          },
+          "https://arbcentrix.com/insights": {
+            "min_words": 300,
+            "word_count": 214
+          },
+          "https://arbcentrix.com/locations": {
+            "min_words": 300,
+            "word_count": 213
+          },
+          "https://arbcentrix.com/newsletter": {
+            "min_words": 300,
+            "word_count": 0
+          },
+          "https://www.arbcentrix.com/locations": {
+            "min_words": 300,
+            "word_count": 213
+          }
+        },
+        "pages": 5
+      },
+      "id": "crawl_thin_content:thin_content",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "low",
+      "title": "thin_content: 5 page(s)",
+      "type": "crawl_thin_content",
+      "urls": [
+        "https://arbcentrix.com/case-study",
+        "https://arbcentrix.com/insights",
+        "https://arbcentrix.com/locations",
+        "https://arbcentrix.com/newsletter",
+        "https://www.arbcentrix.com/locations"
+      ]
+    },
+    {
+      "evidence": {
+        "examples": {
+          "https://arbcentrix.com/": {
+            "meta_description": "brand-only: 'Arbcentrix'",
+            "title": "brand-only: 'Arbcentrix'"
+          },
+          "https://arbcentrix.com/about": {
+            "meta_description": "brand-only: 'Arbcentrix'",
+            "title": "brand-only: 'Arbcentrix'"
+          },
+          "https://arbcentrix.com/accounting": {
+            "meta_description": "brand-only: 'Arbcentrix'",
+            "title": "brand-only: 'Arbcentrix'"
+          },
+          "https://arbcentrix.com/accounting-services": {
+            "meta_description": "brand-only: 'Arbcentrix'",
+            "title": "brand-only: 'Arbcentrix'"
+          },
+          "https://arbcentrix.com/audit": {
+            "meta_description": "brand-only: 'Arbcentrix'",
+            "title": "brand-only: 'Arbcentrix'"
+          }
+        },
+        "pages": 83
+      },
+      "id": "crawl_title_meta_regression:title_meta_regression",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "title_meta_regression: 83 page(s)",
+      "type": "crawl_title_meta_regression",
+      "urls": [
+        "https://arbcentrix.com/",
+        "https://arbcentrix.com/about",
+        "https://arbcentrix.com/accounting",
+        "https://arbcentrix.com/accounting-services",
+        "https://arbcentrix.com/audit",
+        "https://arbcentrix.com/careers",
+        "https://arbcentrix.com/case-study",
+        "https://arbcentrix.com/case-study/business-case-scalable-back-office-optimization-for-u-s-based-telecom-retailer",
+        "https://arbcentrix.com/case-study/the-vendor-dispute-how-evidence-revealed-the-truth",
+        "https://arbcentrix.com/case-study/when-every-week-felt-like-walking-a-tightrope-how-one-company-found-financial-solid-ground",
+        "https://arbcentrix.com/case-study/why-capacity-feels-fragile",
+        "https://arbcentrix.com/client-accounting-services",
+        "https://arbcentrix.com/compliance-operations-specialist",
+        "https://arbcentrix.com/contact",
+        "https://arbcentrix.com/customer-care",
+        "https://arbcentrix.com/digital-transformation",
+        "https://arbcentrix.com/go-to-market-strategy-and-business-development",
+        "https://arbcentrix.com/growth-marketing-officer",
+        "https://arbcentrix.com/insights",
+        "https://arbcentrix.com/insights/automation-without-anxiety",
+        "https://arbcentrix.com/insights/bridging-the-talent-gap",
+        "https://arbcentrix.com/insights/building-resilient-teams-remotely-a-strategy-guide-for-cpa-firms",
+        "https://arbcentrix.com/insights/burnout-in-the-numbers-business",
+        "https://arbcentrix.com/insights/capacity-planning",
+        "https://arbcentrix.com/insights/client-experience-upgrade",
+        "https://arbcentrix.com/insights/compliance-at-scale-offshore-teams-and-the-new-tax-law-landscape",
+        "https://arbcentrix.com/insights/data-driven-accounting",
+        "https://arbcentrix.com/insights/future-proofing-your-cpa-firm",
+        "https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+        "https://arbcentrix.com/insights/how-leading-cpa-firms-stay-compliant-without-burning-out-their-teams",
+        "https://arbcentrix.com/insights/metrics-that-matter",
+        "https://arbcentrix.com/insights/offshoring-myths-debunked",
+        "https://arbcentrix.com/insights/people-tech",
+        "https://arbcentrix.com/insights/reinventing-the-partner-role",
+        "https://arbcentrix.com/insights/retention-over-recruitment",
+        "https://arbcentrix.com/insights/retention-starts-with-respect",
+        "https://arbcentrix.com/insights/silent-attrition",
+        "https://arbcentrix.com/insights/smarter-business-scaling-beyond-headcount",
+        "https://arbcentrix.com/insights/solving-the-capacity-crunch-a-scalable-offshore-staffing-solution-for-cpa-firms",
+        "https://arbcentrix.com/insights/supporting-cpa-firms-in-maintaining-real-time-audit-continuity",
+        "https://arbcentrix.com/insights/the-advisory-advantage",
+        "https://arbcentrix.com/insights/the-modern-cpa-tech-stack",
+        "https://arbcentrix.com/insights/the-price-of-delay",
+        "https://arbcentrix.com/insights/what-top-cpa-firms-are-doing-differently",
+        "https://arbcentrix.com/it-services",
+        "https://arbcentrix.com/kevin-mairs",
+        "https://arbcentrix.com/locations",
+        "https://arbcentrix.com/loss-prevention",
+        "https://arbcentrix.com/maan-sacdalan",
+        "https://arbcentrix.com/newsletter",
+        "https://arbcentrix.com/onboarding-specialist",
+        "https://arbcentrix.com/operations-specialist",
+        "https://arbcentrix.com/order-fulfillment-management",
+        "https://arbcentrix.com/privacy-policy",
+        "https://arbcentrix.com/property-management",
+        "https://arbcentrix.com/recruitment-and-onboarding",
+        "https://arbcentrix.com/remote-auditor",
+        "https://arbcentrix.com/services",
+        "https://arbcentrix.com/tax",
+        "https://arbcentrix.com/terms",
+        "https://arbcentrix.com/trust-center",
+        "https://arbcentrix.com/ystevie-ty",
+        "https://www.arbcentrix.com/",
+        "https://www.arbcentrix.com/about",
+        "https://www.arbcentrix.com/accounting",
+        "https://www.arbcentrix.com/audit",
+        "https://www.arbcentrix.com/careers",
+        "https://www.arbcentrix.com/contact",
+        "https://www.arbcentrix.com/customer-care",
+        "https://www.arbcentrix.com/digital-transformation",
+        "https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+        "https://www.arbcentrix.com/kevin-mairs",
+        "https://www.arbcentrix.com/locations",
+        "https://www.arbcentrix.com/maan-sacdalan",
+        "https://www.arbcentrix.com/order-fulfillment-management",
+        "https://www.arbcentrix.com/privacy-policy",
+        "https://www.arbcentrix.com/property-management",
+        "https://www.arbcentrix.com/recruitment-and-onboarding",
+        "https://www.arbcentrix.com/services",
+        "https://www.arbcentrix.com/tax",
+        "https://www.arbcentrix.com/terms",
+        "https://www.arbcentrix.com/trust-center",
+        "https://www.arbcentrix.com/ystevie-ty"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/about"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/about",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/about",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/about"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/accounting"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/accounting",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/accounting",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/accounting"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/audit"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/audit",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/audit",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/audit"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/careers"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/careers",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/careers",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/careers"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/contact"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/contact",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/contact",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/contact"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/customer-care"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/customer-care",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/customer-care",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/customer-care"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/digital-transformation"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/digital-transformation",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/digital-transformation",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/digital-transformation"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/go-to-market-strategy-and-business-development"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/go-to-market-strategy-and-business-development"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/kevin-mairs"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/kevin-mairs",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/kevin-mairs",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/kevin-mairs"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/locations"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/locations",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/locations",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/locations"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/maan-sacdalan"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/maan-sacdalan",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/maan-sacdalan",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/maan-sacdalan"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/order-fulfillment-management"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/order-fulfillment-management",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/order-fulfillment-management",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/order-fulfillment-management"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/privacy-policy"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/privacy-policy",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/privacy-policy",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/privacy-policy"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/property-management"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/property-management",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/property-management",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/property-management"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/recruitment-and-onboarding"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/recruitment-and-onboarding",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/recruitment-and-onboarding",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/recruitment-and-onboarding"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/services"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/services",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/services",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/services"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/tax"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/tax",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/tax",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/tax"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/terms"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/terms",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/terms",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/terms"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/trust-center"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/trust-center",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/trust-center",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/trust-center"
+      ]
+    },
+    {
+      "evidence": {
+        "canonicals": [
+          "https://arbcentrix.com/ystevie-ty"
+        ],
+        "first_seen": "2026-11-26T04:30:19+00:00"
+      },
+      "id": "alert_canonical_changed:https://www.arbcentrix.com/ystevie-ty",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert canonical_changed on https://www.arbcentrix.com/ystevie-ty",
+      "type": "alert_canonical_changed",
+      "urls": [
+        "https://www.arbcentrix.com/ystevie-ty"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-10-26T12:37:25+00:00",
+        "fraction_lost": 0.431,
+        "words_before": 1612,
+        "words_now": 918
+      },
+      "id": "alert_content_shrink:https://arbcentrix.com/recruitment-and-onboarding",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "medium",
+      "title": "Open alert content_shrink on https://arbcentrix.com/recruitment-and-onboarding",
+      "type": "alert_content_shrink",
+      "urls": [
+        "https://arbcentrix.com/recruitment-and-onboarding"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "robots_meta": "noindex",
+        "x_robots_tag": null
+      },
+      "id": "alert_noindex_added:https://www.arbcentrix.com/privacy-policy",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "critical",
+      "title": "Open alert noindex_added on https://www.arbcentrix.com/privacy-policy",
+      "type": "alert_noindex_added",
+      "urls": [
+        "https://www.arbcentrix.com/privacy-policy"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "robots_meta": "noindex",
+        "x_robots_tag": null
+      },
+      "id": "alert_noindex_added:https://www.arbcentrix.com/terms",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "critical",
+      "title": "Open alert noindex_added on https://www.arbcentrix.com/terms",
+      "type": "alert_noindex_added",
+      "urls": [
+        "https://www.arbcentrix.com/terms"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://arbcentrix.com/insights/growth-shows-up-in-the-details"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-10-27T00:29:47+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://arbcentrix.com/terms",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://arbcentrix.com/terms",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://arbcentrix.com/terms"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/about",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/about",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/about"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/accounting",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/accounting",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/accounting"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/audit",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/audit",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/audit"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/careers",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/careers",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/careers"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/contact",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/contact",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/contact"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/customer-care",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/customer-care",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/customer-care"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/digital-transformation",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/digital-transformation",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/digital-transformation"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/go-to-market-strategy-and-business-development",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/go-to-market-strategy-and-business-development"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/kevin-mairs",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/kevin-mairs",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/kevin-mairs"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/locations",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/locations",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/locations"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/maan-sacdalan",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/maan-sacdalan",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/maan-sacdalan"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/order-fulfillment-management",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/order-fulfillment-management",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/order-fulfillment-management"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/privacy-policy",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/privacy-policy",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/privacy-policy"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/property-management",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/property-management",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/property-management"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/recruitment-and-onboarding",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/recruitment-and-onboarding",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/recruitment-and-onboarding"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/services",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/services",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/services"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/tax",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/tax",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/tax"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/terms",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/terms",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/terms"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/trust-center",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/trust-center",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/trust-center"
+      ]
+    },
+    {
+      "evidence": {
+        "first_seen": "2026-11-26T04:30:19+00:00",
+        "meta_description": "brand-only: 'Arbcentrix'",
+        "title": "brand-only: 'Arbcentrix'"
+      },
+      "id": "alert_title_meta_regression:https://www.arbcentrix.com/ystevie-ty",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": "high",
+      "title": "Open alert title_meta_regression on https://www.arbcentrix.com/ystevie-ty",
+      "type": "alert_title_meta_regression",
+      "urls": [
+        "https://www.arbcentrix.com/ystevie-ty"
+      ]
+    },
+    {
+      "evidence": {
+        "clicks": 2,
+        "ctr": 0.1667,
+        "impressions": 12,
+        "position": 3.92
+      },
+      "id": "striking_distance:savya financial center hiring|https://arbcentrix.com/careers",
+      "priority": null,
+      "queries": [
+        "savya financial center hiring"
+      ],
+      "scores": null,
+      "severity": null,
+      "title": "'savya financial center hiring' ranks 3.92 for https://arbcentrix.com/careers",
+      "type": "striking_distance",
+      "urls": [
+        "https://arbcentrix.com/careers"
+      ]
+    },
+    {
+      "evidence": {
+        "clicks_before": 25,
+        "clicks_now": 9,
+        "fraction_lost": 0.64,
+        "impressions_before": 291,
+        "impressions_now": 147
+      },
+      "id": "page_decline:https://arbcentrix.com/locations",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/locations lost clicks",
+      "type": "page_decline",
+      "urls": [
+        "https://arbcentrix.com/locations"
+      ]
+    },
+    {
+      "evidence": {
+        "clicks_before": 70,
+        "clicks_now": 37,
+        "fraction_lost": 0.4714,
+        "impressions_before": 436,
+        "impressions_now": 263
+      },
+      "id": "page_decline:https://arbcentrix.com/",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/ lost clicks",
+      "type": "page_decline",
+      "urls": [
+        "https://arbcentrix.com/"
+      ]
+    },
+    {
+      "evidence": {
+        "impressions": 0,
+        "window": [
+          "2026-11-06",
+          "2026-12-03"
+        ]
+      },
+      "id": "critical_no_impressions:https://arbcentrix.com/services",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/services had no search impressions",
+      "type": "critical_no_impressions",
+      "urls": [
+        "https://arbcentrix.com/services"
+      ]
+    },
+    {
+      "evidence": {
+        "impressions": 0,
+        "window": [
+          "2026-11-06",
+          "2026-12-03"
+        ]
+      },
+      "id": "critical_no_impressions:https://arbcentrix.com/accounting",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/accounting had no search impressions",
+      "type": "critical_no_impressions",
+      "urls": [
+        "https://arbcentrix.com/accounting"
+      ]
+    },
+    {
+      "evidence": {
+        "impressions": 0,
+        "window": [
+          "2026-11-06",
+          "2026-12-03"
+        ]
+      },
+      "id": "critical_no_impressions:https://arbcentrix.com/audit",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/audit had no search impressions",
+      "type": "critical_no_impressions",
+      "urls": [
+        "https://arbcentrix.com/audit"
+      ]
+    },
+    {
+      "evidence": {
+        "impressions": 0,
+        "window": [
+          "2026-11-06",
+          "2026-12-03"
+        ]
+      },
+      "id": "critical_no_impressions:https://arbcentrix.com/property-management",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/property-management had no search impressions",
+      "type": "critical_no_impressions",
+      "urls": [
+        "https://arbcentrix.com/property-management"
+      ]
+    },
+    {
+      "evidence": {
+        "impressions": 0,
+        "window": [
+          "2026-11-06",
+          "2026-12-03"
+        ]
+      },
+      "id": "critical_no_impressions:https://arbcentrix.com/go-to-market-strategy-and-business-development",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/go-to-market-strategy-and-business-development had no search impressions",
+      "type": "critical_no_impressions",
+      "urls": [
+        "https://arbcentrix.com/go-to-market-strategy-and-business-development"
+      ]
+    },
+    {
+      "evidence": {
+        "impressions": 0,
+        "window": [
+          "2026-11-06",
+          "2026-12-03"
+        ]
+      },
+      "id": "critical_no_impressions:https://arbcentrix.com/order-fulfillment-management",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "https://arbcentrix.com/order-fulfillment-management had no search impressions",
+      "type": "critical_no_impressions",
+      "urls": [
+        "https://arbcentrix.com/order-fulfillment-management"
+      ]
+    },
+    {
+      "evidence": {
+        "by_page": {
+          "https://arbcentrix.com/": {
+            "field": null,
+            "lab": {
+              "cls": 0.03,
+              "fcp_ms": 1155,
+              "lcp_ms": 6508,
+              "performance": 55,
+              "si_ms": 5566,
+              "tbt_ms": 698
+            },
+            "lab_lcp_ms": 6508
+          },
+          "https://arbcentrix.com/about": {
+            "field": null,
+            "lab": {
+              "cls": 0.001,
+              "fcp_ms": 1172,
+              "lcp_ms": 6333,
+              "performance": 69,
+              "si_ms": 5701,
+              "tbt_ms": 220
+            },
+            "lab_lcp_ms": 6333
+          },
+          "https://arbcentrix.com/accounting": {
+            "field": null,
+            "lab": {
+              "cls": 0.035,
+              "fcp_ms": 1148,
+              "lcp_ms": 10716,
+              "performance": 72,
+              "si_ms": 4582,
+              "tbt_ms": 73
+            },
+            "lab_lcp_ms": 10716
+          },
+          "https://arbcentrix.com/audit": {
+            "field": null,
+            "lab": {
+              "cls": 0.0,
+              "fcp_ms": 1173,
+              "lcp_ms": 9497,
+              "performance": 55,
+              "si_ms": 5393,
+              "tbt_ms": 616
+            },
+            "lab_lcp_ms": 9497
+          },
+          "https://arbcentrix.com/case-study": {
+            "field": null,
+            "lab": {
+              "cls": 0,
+              "fcp_ms": 949,
+              "lcp_ms": 6817,
+              "performance": 69,
+              "si_ms": 2423,
+              "tbt_ms": 327
+            },
+            "lab_lcp_ms": 6817
+          },
+          "https://arbcentrix.com/contact": {
+            "field": null,
+            "lab": {
+              "cls": 0,
+              "fcp_ms": 1002,
+              "lcp_ms": 7104,
+              "performance": 57,
+              "si_ms": 4044,
+              "tbt_ms": 703
+            },
+            "lab_lcp_ms": 7104
+          },
+          "https://arbcentrix.com/customer-care": {
+            "field": null,
+            "lab": {
+              "cls": 0.002,
+              "fcp_ms": 1163,
+              "lcp_ms": 10456,
+              "performance": 66,
+              "si_ms": 4044,
+              "tbt_ms": 316
+            },
+            "lab_lcp_ms": 10456
+          },
+          "https://arbcentrix.com/digital-transformation": {
+            "field": null,
+            "lab": {
+              "cls": 0.0,
+              "fcp_ms": 1170,
+              "lcp_ms": 7801,
+              "performance": 69,
+              "si_ms": 3599,
+              "tbt_ms": 272
+            },
+            "lab_lcp_ms": 7801
+          },
+          "https://arbcentrix.com/go-to-market-strategy-and-business-development": {
+            "field": null,
+            "lab": {
+              "cls": 0.002,
+              "fcp_ms": 1130,
+              "lcp_ms": 7676,
+              "performance": 75,
+              "si_ms": 3081,
+              "tbt_ms": 44
+            },
+            "lab_lcp_ms": 7676
+          },
+          "https://arbcentrix.com/insights": {
+            "field": null,
+            "lab": {
+              "cls": 0,
+              "fcp_ms": 970,
+              "lcp_ms": 4954,
+              "performance": 78,
+              "si_ms": 2420,
+              "tbt_ms": 216
+            },
+            "lab_lcp_ms": 4954
+          },
+          "https://arbcentrix.com/order-fulfillment-management": {
+            "field": null,
+            "lab": {
+              "cls": 0.002,
+              "fcp_ms": 1121,
+              "lcp_ms": 7234,
+              "performance": 70,
+              "si_ms": 3352,
+              "tbt_ms": 248
+            },
+            "lab_lcp_ms": 7234
+          },
+          "https://arbcentrix.com/property-management": {
+            "field": null,
+            "lab": {
+              "cls": 0.015,
+              "fcp_ms": 1152,
+              "lcp_ms": 6372,
+              "performance": 74,
+              "si_ms": 3032,
+              "tbt_ms": 174
+            },
+            "lab_lcp_ms": 6372
+          },
+          "https://arbcentrix.com/recruitment-and-onboarding": {
+            "field": null,
+            "lab": {
+              "cls": 0.011,
+              "fcp_ms": 1258,
+              "lcp_ms": 8793,
+              "performance": 58,
+              "si_ms": 4712,
+              "tbt_ms": 554
+            },
+            "lab_lcp_ms": 8793
+          },
+          "https://arbcentrix.com/services": {
+            "field": null,
+            "lab": {
+              "cls": 0.002,
+              "fcp_ms": 1010,
+              "lcp_ms": 5942,
+              "performance": 72,
+              "si_ms": 2256,
+              "tbt_ms": 288
+            },
+            "lab_lcp_ms": 5942
+          },
+          "https://arbcentrix.com/tax": {
+            "field": null,
+            "lab": {
+              "cls": 0.0,
+              "fcp_ms": 1160,
+              "lcp_ms": 7517,
+              "performance": 72,
+              "si_ms": 4866,
+              "tbt_ms": 105
+            },
+            "lab_lcp_ms": 7517
+          }
+        },
+        "pages": 15,
+        "strategy": "mobile"
+      },
+      "id": "psi_poor:mobile",
+      "priority": null,
+      "queries": [],
+      "scores": null,
+      "severity": null,
+      "title": "15 critical page(s) slow on mobile",
+      "type": "psi_poor",
+      "urls": [
+        "https://arbcentrix.com/",
+        "https://arbcentrix.com/about",
+        "https://arbcentrix.com/accounting",
+        "https://arbcentrix.com/audit",
+        "https://arbcentrix.com/case-study",
+        "https://arbcentrix.com/contact",
+        "https://arbcentrix.com/customer-care",
+        "https://arbcentrix.com/digital-transformation",
+        "https://arbcentrix.com/go-to-market-strategy-and-business-development",
+        "https://arbcentrix.com/insights",
+        "https://arbcentrix.com/order-fulfillment-management",
+        "https://arbcentrix.com/property-management",
+        "https://arbcentrix.com/recruitment-and-onboarding",
+        "https://arbcentrix.com/services",
+        "https://arbcentrix.com/tax"
+      ]
+    }
+  ],
+  "changes": {
+    "pages": {
+      "gainers": [
+        {
+          "before": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 18,
+            "position": 6.44
+          },
+          "clicks_change": 2,
+          "impressions_change": 0,
+          "now": {
+            "clicks": 2,
+            "ctr": 0.1111,
+            "impressions": 18,
+            "position": 6.56
+          },
+          "page": "https://arbcentrix.com/operations-specialist"
+        },
+        {
+          "before": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 106,
+            "position": 1.9
+          },
+          "clicks_change": 1,
+          "impressions_change": -44,
+          "now": {
+            "clicks": 1,
+            "ctr": 0.0161,
+            "impressions": 62,
+            "position": 2.1
+          },
+          "page": "https://arbcentrix.com/loss-prevention"
+        },
+        {
+          "before": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 53,
+            "position": 1.81
+          },
+          "clicks_change": 1,
+          "impressions_change": -32,
+          "now": {
+            "clicks": 1,
+            "ctr": 0.0476,
+            "impressions": 21,
+            "position": 5.52
+          },
+          "page": "https://arbcentrix.com/kevin-mairs"
+        },
+        {
+          "before": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 37,
+            "position": 5.27
+          },
+          "clicks_change": 1,
+          "impressions_change": 19,
+          "now": {
+            "clicks": 1,
+            "ctr": 0.0179,
+            "impressions": 56,
+            "position": 4.14
+          },
+          "page": "https://arbcentrix.com/digital-transformation"
+        }
+      ],
+      "losers": [
+        {
+          "before": {
+            "clicks": 70,
+            "ctr": 0.1606,
+            "impressions": 436,
+            "position": 4.0
+          },
+          "clicks_change": -33,
+          "impressions_change": -173,
+          "now": {
+            "clicks": 37,
+            "ctr": 0.1407,
+            "impressions": 263,
+            "position": 7.22
+          },
+          "page": "https://arbcentrix.com/"
+        },
+        {
+          "before": {
+            "clicks": 25,
+            "ctr": 0.0859,
+            "impressions": 291,
+            "position": 1.76
+          },
+          "clicks_change": -16,
+          "impressions_change": -144,
+          "now": {
+            "clicks": 9,
+            "ctr": 0.0612,
+            "impressions": 147,
+            "position": 4.78
+          },
+          "page": "https://arbcentrix.com/locations"
+        },
+        {
+          "before": {
+            "clicks": 20,
+            "ctr": 0.0612,
+            "impressions": 327,
+            "position": 2.85
+          },
+          "clicks_change": -4,
+          "impressions_change": -143,
+          "now": {
+            "clicks": 16,
+            "ctr": 0.087,
+            "impressions": 184,
+            "position": 3.04
+          },
+          "page": "https://arbcentrix.com/careers"
+        },
+        {
+          "before": {
+            "clicks": 4,
+            "ctr": 0.0488,
+            "impressions": 82,
+            "position": 4.72
+          },
+          "clicks_change": -2,
+          "impressions_change": -20,
+          "now": {
+            "clicks": 2,
+            "ctr": 0.0323,
+            "impressions": 62,
+            "position": 4.63
+          },
+          "page": "https://arbcentrix.com/ystevie-ty"
+        },
+        {
+          "before": {
+            "clicks": 7,
+            "ctr": 0.0196,
+            "impressions": 357,
+            "position": 2.67
+          },
+          "clicks_change": -1,
+          "impressions_change": -158,
+          "now": {
+            "clicks": 6,
+            "ctr": 0.0302,
+            "impressions": 199,
+            "position": 4.23
+          },
+          "page": "https://arbcentrix.com/about"
+        },
+        {
+          "before": {
+            "clicks": 1,
+            "ctr": 0.0233,
+            "impressions": 43,
+            "position": 4.37
+          },
+          "clicks_change": -1,
+          "impressions_change": -20,
+          "now": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 23,
+            "position": 15.65
+          },
+          "page": "https://arbcentrix.com/growth-marketing-officer"
+        },
+        {
+          "before": {
+            "clicks": 1,
+            "ctr": 0.025,
+            "impressions": 40,
+            "position": 3.35
+          },
+          "clicks_change": -1,
+          "impressions_change": -27,
+          "now": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 13,
+            "position": 3.31
+          },
+          "page": "https://arbcentrix.com/maan-sacdalan"
+        }
+      ],
+      "lost": [
+        "http://arbcentrix.com/",
+        "https://arbcentrix.com/case-study/the-vendor-dispute-how-evidence-revealed-the-truth",
+        "https://arbcentrix.com/case-study/when-every-week-felt-like-walking-a-tightrope-how-one-company-found-financial-solid-ground",
+        "https://arbcentrix.com/case-study/why-capacity-feels-fragile",
+        "https://arbcentrix.com/insights/future-proofing-your-cpa-firm",
+        "https://arbcentrix.com/insights/people-tech",
+        "https://arbcentrix.com/insights/reinventing-the-partner-role",
+        "https://arbcentrix.com/insights/retention-starts-with-respect",
+        "https://arbcentrix.com/insights/silent-attrition",
+        "https://arbcentrix.com/insights/the-price-of-delay",
+        "https://arbcentrix.com/order-fulfillment-management",
+        "https://arbcentrix.com/property-management"
+      ],
+      "new": [
+        "https://arbcentrix.com/case-study",
+        "https://arbcentrix.com/contact",
+        "https://arbcentrix.com/insights/data-driven-accounting",
+        "https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+        "https://arbcentrix.com/insights/the-advisory-advantage",
+        "https://www.arbcentrix.com/"
+      ]
+    },
+    "queries": {
+      "gainers": [
+        {
+          "before": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 14,
+            "position": 1.0
+          },
+          "clicks_change": 8,
+          "impressions_change": 85,
+          "now": {
+            "clicks": 8,
+            "ctr": 0.0808,
+            "impressions": 99,
+            "position": 5.01
+          },
+          "query": "arbcentrix philippines"
+        },
+        {
+          "before": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 16,
+            "position": 7.62
+          },
+          "clicks_change": 2,
+          "impressions_change": -4,
+          "now": {
+            "clicks": 2,
+            "ctr": 0.1667,
+            "impressions": 12,
+            "position": 3.92
+          },
+          "query": "savya financial center hiring"
+        },
+        {
+          "before": {
+            "clicks": 0,
+            "ctr": null,
+            "impressions": 0,
+            "position": null
+          },
+          "clicks_change": 1,
+          "impressions_change": 1,
+          "now": {
+            "clicks": 1,
+            "ctr": 1.0,
+            "impressions": 1,
+            "position": 1.0
+          },
+          "query": "job openings"
+        }
+      ],
+      "losers": [
+        {
+          "before": {
+            "clicks": 48,
+            "ctr": 0.0737,
+            "impressions": 651,
+            "position": 1.11
+          },
+          "clicks_change": -23,
+          "impressions_change": -328,
+          "now": {
+            "clicks": 25,
+            "ctr": 0.0774,
+            "impressions": 323,
+            "position": 1.05
+          },
+          "query": "arbcentrix"
+        },
+        {
+          "before": {
+            "clicks": 11,
+            "ctr": 0.0643,
+            "impressions": 171,
+            "position": 1.0
+          },
+          "clicks_change": -7,
+          "impressions_change": -122,
+          "now": {
+            "clicks": 4,
+            "ctr": 0.0816,
+            "impressions": 49,
+            "position": 1.22
+          },
+          "query": "arbcentrix corp"
+        },
+        {
+          "before": {
+            "clicks": 3,
+            "ctr": 0.0625,
+            "impressions": 48,
+            "position": 3.19
+          },
+          "clicks_change": -3,
+          "impressions_change": -48,
+          "now": {
+            "clicks": 0,
+            "ctr": null,
+            "impressions": 0,
+            "position": null
+          },
+          "query": "arbcentrix corporation"
+        },
+        {
+          "before": {
+            "clicks": 1,
+            "ctr": 0.5,
+            "impressions": 2,
+            "position": 3.0
+          },
+          "clicks_change": -1,
+          "impressions_change": -2,
+          "now": {
+            "clicks": 0,
+            "ctr": null,
+            "impressions": 0,
+            "position": null
+          },
+          "query": "abcentrix"
+        },
+        {
+          "before": {
+            "clicks": 1,
+            "ctr": 0.5,
+            "impressions": 2,
+            "position": 2.5
+          },
+          "clicks_change": -1,
+          "impressions_change": 7,
+          "now": {
+            "clicks": 0,
+            "ctr": 0.0,
+            "impressions": 9,
+            "position": 4.22
+          },
+          "query": "dennis ty"
+        }
+      ],
+      "lost": [
+        "abcentrix",
+        "abrz",
+        "arb core",
+        "arb enterprises",
+        "arb team",
+        "arbantech",
+        "arbcentrix corporation",
+        "arbicenter",
+        "arbrix floor scrubber",
+        "centrix bpo",
+        "customer service representative position",
+        "iba pa",
+        "is she still in this role"
+      ],
+      "new": [
+        "address",
+        "andrei ty",
+        "arbnerfg",
+        "arcainc.us",
+        "arcbright",
+        "give me more",
+        "hiring accountant",
+        "how to contact them",
+        "job openings",
+        "job seeker",
+        "kibrann llc",
+        "maan bautista",
+        "savya financial center",
+        "savya financial center arca south",
+        "what is their reputation"
+      ]
+    },
+    "window": {
+      "before": [
+        "2026-10-09",
+        "2026-11-05"
+      ],
+      "now": [
+        "2026-11-06",
+        "2026-12-03"
+      ]
+    }
+  },
+  "generated_at": "2026-12-06T22:44:01+00:00",
+  "kpis": {
+    "28d_vs_last_year": {
+      "ga4": {
+        "all_channels": {
+          "key_events_by_name": {},
+          "metrics": {
+            "engaged_sessions": {
+              "before": 0,
+              "change": 177,
+              "change_pct": null,
+              "now": 177
+            },
+            "engagement_rate": {
+              "before": null,
+              "change": null,
+              "change_pct": null,
+              "now": 0.4116
+            },
+            "key_events": {
+              "before": 0,
+              "change": 0,
+              "change_pct": null,
+              "now": 0
+            },
+            "sessions": {
+              "before": 0,
+              "change": 430,
+              "change_pct": null,
+              "now": 430
+            }
+          }
+        },
+        "organic": {
+          "key_events_by_name": {},
+          "metrics": {
+            "engaged_sessions": {
+              "before": 0,
+              "change": 67,
+              "change_pct": null,
+              "now": 67
+            },
+            "engagement_rate": {
+              "before": null,
+              "change": null,
+              "change_pct": null,
+              "now": 0.5877
+            },
+            "key_events": {
+              "before": 0,
+              "change": 0,
+              "change_pct": null,
+              "now": 0
+            },
+            "sessions": {
+              "before": 0,
+              "change": 114,
+              "change_pct": null,
+              "now": 114
+            }
+          }
+        }
+      },
+      "gsc": {
+        "clicks": {
+          "before": 90,
+          "change": -14,
+          "change_pct": -0.1556,
+          "now": 76
+        },
+        "ctr": {
+          "before": 0.0414,
+          "change": 0.0178,
+          "change_pct": 0.43,
+          "now": 0.0592
+        },
+        "impressions": {
+          "before": 2172,
+          "change": -888,
+          "change_pct": -0.4088,
+          "now": 1284
+        },
+        "position": {
+          "before": 2.93,
+          "change": 2.36,
+          "change_pct": 0.8055,
+          "now": 5.29
+        }
+      }
+    },
+    "28d_vs_prev": {
+      "ga4": {
+        "all_channels": {
+          "key_events_by_name": {},
+          "metrics": {
+            "engaged_sessions": {
+              "before": 150,
+              "change": 27,
+              "change_pct": 0.18,
+              "now": 177
+            },
+            "engagement_rate": {
+              "before": 0.5814,
+              "change": -0.1698,
+              "change_pct": -0.2921,
+              "now": 0.4116
+            },
+            "key_events": {
+              "before": 0,
+              "change": 0,
+              "change_pct": null,
+              "now": 0
+            },
+            "sessions": {
+              "before": 258,
+              "change": 172,
+              "change_pct": 0.6667,
+              "now": 430
+            }
+          }
+        },
+        "organic": {
+          "key_events_by_name": {},
+          "metrics": {
+            "engaged_sessions": {
+              "before": 50,
+              "change": 17,
+              "change_pct": 0.34,
+              "now": 67
+            },
+            "engagement_rate": {
+              "before": 0.7143,
+              "change": -0.1266,
+              "change_pct": -0.1772,
+              "now": 0.5877
+            },
+            "key_events": {
+              "before": 0,
+              "change": 0,
+              "change_pct": null,
+              "now": 0
+            },
+            "sessions": {
+              "before": 70,
+              "change": 44,
+              "change_pct": 0.6286,
+              "now": 114
+            }
+          }
+        }
+      },
+      "gsc": {
+        "clicks": {
+          "before": 129,
+          "change": -53,
+          "change_pct": -0.4109,
+          "now": 76
+        },
+        "ctr": {
+          "before": 0.0564,
+          "change": 0.0028,
+          "change_pct": 0.0496,
+          "now": 0.0592
+        },
+        "impressions": {
+          "before": 2289,
+          "change": -1005,
+          "change_pct": -0.4391,
+          "now": 1284
+        },
+        "position": {
+          "before": 3.24,
+          "change": 2.05,
+          "change_pct": 0.6327,
+          "now": 5.29
+        }
+      }
+    },
+    "7d_vs_prev": {
+      "ga4": {
+        "all_channels": {
+          "key_events_by_name": {},
+          "metrics": {
+            "engaged_sessions": {
+              "before": 70,
+              "change": -23,
+              "change_pct": -0.3286,
+              "now": 47
+            },
+            "engagement_rate": {
+              "before": 0.4459,
+              "change": -0.0669,
+              "change_pct": -0.15,
+              "now": 0.379
+            },
+            "key_events": {
+              "before": 0,
+              "change": 0,
+              "change_pct": null,
+              "now": 0
+            },
+            "sessions": {
+              "before": 157,
+              "change": -33,
+              "change_pct": -0.2102,
+              "now": 124
+            }
+          }
+        },
+        "organic": {
+          "key_events_by_name": {},
+          "metrics": {
+            "engaged_sessions": {
+              "before": 20,
+              "change": -5,
+              "change_pct": -0.25,
+              "now": 15
+            },
+            "engagement_rate": {
+              "before": 0.625,
+              "change": -0.0481,
+              "change_pct": -0.077,
+              "now": 0.5769
+            },
+            "key_events": {
+              "before": 0,
+              "change": 0,
+              "change_pct": null,
+              "now": 0
+            },
+            "sessions": {
+              "before": 32,
+              "change": -6,
+              "change_pct": -0.1875,
+              "now": 26
+            }
+          }
+        }
+      },
+      "gsc": {
+        "clicks": {
+          "before": 24,
+          "change": -7,
+          "change_pct": -0.2917,
+          "now": 17
+        },
+        "ctr": {
+          "before": 0.0816,
+          "change": -0.0244,
+          "change_pct": -0.299,
+          "now": 0.0572
+        },
+        "impressions": {
+          "before": 294,
+          "change": 3,
+          "change_pct": 0.0102,
+          "now": 297
+        },
+        "position": {
+          "before": 4.26,
+          "change": 5.04,
+          "change_pct": 1.1831,
+          "now": 9.3
+        }
+      }
+    }
+  },
+  "labels_applied": false,
+  "psi": {
+    "date": "2026-12-03",
+    "results": [
+      {
+        "fetched_at": "2026-12-03T22:14:07+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.03,
+          "fcp_ms": 1155,
+          "lcp_ms": 6508,
+          "performance": 55,
+          "si_ms": 5566,
+          "tbt_ms": 698
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/"
+      },
+      {
+        "fetched_at": "2026-12-03T22:14:29+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.001,
+          "fcp_ms": 381,
+          "lcp_ms": 1589,
+          "performance": 71,
+          "si_ms": 1785,
+          "tbt_ms": 472
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/"
+      },
+      {
+        "fetched_at": "2026-12-03T22:14:51+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.002,
+          "fcp_ms": 1010,
+          "lcp_ms": 5942,
+          "performance": 72,
+          "si_ms": 2256,
+          "tbt_ms": 288
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/services"
+      },
+      {
+        "fetched_at": "2026-12-03T22:15:08+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.0,
+          "fcp_ms": 307,
+          "lcp_ms": 1395,
+          "performance": 75,
+          "si_ms": 807,
+          "tbt_ms": 496
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/services"
+      },
+      {
+        "fetched_at": "2026-12-03T22:15:30+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.035,
+          "fcp_ms": 1148,
+          "lcp_ms": 10716,
+          "performance": 72,
+          "si_ms": 4582,
+          "tbt_ms": 73
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/accounting"
+      },
+      {
+        "fetched_at": "2026-12-03T22:15:45+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.007,
+          "fcp_ms": 359,
+          "lcp_ms": 1409,
+          "performance": 93,
+          "si_ms": 1388,
+          "tbt_ms": 110
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/accounting"
+      },
+      {
+        "fetched_at": "2026-12-03T22:16:00+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.0,
+          "fcp_ms": 1173,
+          "lcp_ms": 9497,
+          "performance": 55,
+          "si_ms": 5393,
+          "tbt_ms": 616
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/audit"
+      },
+      {
+        "fetched_at": "2026-12-03T22:16:20+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.018,
+          "fcp_ms": 398,
+          "lcp_ms": 1366,
+          "performance": 66,
+          "si_ms": 1654,
+          "tbt_ms": 906
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/audit"
+      },
+      {
+        "fetched_at": "2026-12-03T22:16:57+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.0,
+          "fcp_ms": 1160,
+          "lcp_ms": 7517,
+          "performance": 72,
+          "si_ms": 4866,
+          "tbt_ms": 105
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/tax"
+      },
+      {
+        "fetched_at": "2026-12-03T22:17:12+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.006,
+          "fcp_ms": 403,
+          "lcp_ms": 1546,
+          "performance": 73,
+          "si_ms": 1657,
+          "tbt_ms": 456
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/tax"
+      },
+      {
+        "fetched_at": "2026-12-03T22:17:32+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0,
+          "fcp_ms": 1002,
+          "lcp_ms": 7104,
+          "performance": 57,
+          "si_ms": 4044,
+          "tbt_ms": 703
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/contact"
+      },
+      {
+        "fetched_at": "2026-12-03T22:17:49+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0,
+          "fcp_ms": 312,
+          "lcp_ms": 1561,
+          "performance": 88,
+          "si_ms": 922,
+          "tbt_ms": 205
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/contact"
+      },
+      {
+        "fetched_at": "2026-12-03T22:18:05+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.001,
+          "fcp_ms": 1172,
+          "lcp_ms": 6333,
+          "performance": 69,
+          "si_ms": 5701,
+          "tbt_ms": 220
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/about"
+      },
+      {
+        "fetched_at": "2026-12-03T22:18:22+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.001,
+          "fcp_ms": 373,
+          "lcp_ms": 1290,
+          "performance": 84,
+          "si_ms": 1349,
+          "tbt_ms": 286
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/about"
+      },
+      {
+        "fetched_at": "2026-12-03T22:18:43+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0,
+          "fcp_ms": 970,
+          "lcp_ms": 4954,
+          "performance": 78,
+          "si_ms": 2420,
+          "tbt_ms": 216
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/insights"
+      },
+      {
+        "fetched_at": "2026-12-03T22:18:58+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0,
+          "fcp_ms": 318,
+          "lcp_ms": 1186,
+          "performance": 94,
+          "si_ms": 795,
+          "tbt_ms": 161
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/insights"
+      },
+      {
+        "fetched_at": "2026-12-03T22:19:14+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0,
+          "fcp_ms": 949,
+          "lcp_ms": 6817,
+          "performance": 69,
+          "si_ms": 2423,
+          "tbt_ms": 327
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/case-study"
+      },
+      {
+        "fetched_at": "2026-12-03T22:19:30+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0,
+          "fcp_ms": 285,
+          "lcp_ms": 1045,
+          "performance": 88,
+          "si_ms": 458,
+          "tbt_ms": 267
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/case-study"
+      },
+      {
+        "fetched_at": "2026-12-03T22:19:47+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.002,
+          "fcp_ms": 1163,
+          "lcp_ms": 10456,
+          "performance": 66,
+          "si_ms": 4044,
+          "tbt_ms": 316
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/customer-care"
+      },
+      {
+        "fetched_at": "2026-12-03T22:20:08+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.001,
+          "fcp_ms": 351,
+          "lcp_ms": 1153,
+          "performance": 96,
+          "si_ms": 763,
+          "tbt_ms": 113
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/customer-care"
+      },
+      {
+        "fetched_at": "2026-12-03T22:20:22+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.015,
+          "fcp_ms": 1152,
+          "lcp_ms": 6372,
+          "performance": 74,
+          "si_ms": 3032,
+          "tbt_ms": 174
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/property-management"
+      },
+      {
+        "fetched_at": "2026-12-03T22:20:36+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.001,
+          "fcp_ms": 374,
+          "lcp_ms": 1134,
+          "performance": 95,
+          "si_ms": 864,
+          "tbt_ms": 135
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/property-management"
+      },
+      {
+        "fetched_at": "2026-12-03T22:21:05+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.011,
+          "fcp_ms": 1258,
+          "lcp_ms": 8793,
+          "performance": 58,
+          "si_ms": 4712,
+          "tbt_ms": 554
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/recruitment-and-onboarding"
+      },
+      {
+        "fetched_at": "2026-12-03T22:21:23+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.004,
+          "fcp_ms": 364,
+          "lcp_ms": 1254,
+          "performance": 84,
+          "si_ms": 1044,
+          "tbt_ms": 301
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/recruitment-and-onboarding"
+      },
+      {
+        "fetched_at": "2026-12-03T22:21:47+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.0,
+          "fcp_ms": 1170,
+          "lcp_ms": 7801,
+          "performance": 69,
+          "si_ms": 3599,
+          "tbt_ms": 272
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/digital-transformation"
+      },
+      {
+        "fetched_at": "2026-12-03T22:22:03+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.001,
+          "fcp_ms": 362,
+          "lcp_ms": 1259,
+          "performance": 91,
+          "si_ms": 921,
+          "tbt_ms": 197
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/digital-transformation"
+      },
+      {
+        "fetched_at": "2026-12-03T22:22:23+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.002,
+          "fcp_ms": 1130,
+          "lcp_ms": 7676,
+          "performance": 75,
+          "si_ms": 3081,
+          "tbt_ms": 44
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/go-to-market-strategy-and-business-development"
+      },
+      {
+        "fetched_at": "2026-12-03T22:22:35+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.007,
+          "fcp_ms": 368,
+          "lcp_ms": 1193,
+          "performance": 97,
+          "si_ms": 760,
+          "tbt_ms": 42
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/go-to-market-strategy-and-business-development"
+      },
+      {
+        "fetched_at": "2026-12-03T22:22:49+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.002,
+          "fcp_ms": 1121,
+          "lcp_ms": 7234,
+          "performance": 70,
+          "si_ms": 3352,
+          "tbt_ms": 248
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "mobile",
+        "url": "https://arbcentrix.com/order-fulfillment-management"
+      },
+      {
+        "fetched_at": "2026-12-03T22:23:06+00:00",
+        "field": null,
+        "lab": {
+          "cls": 0.001,
+          "fcp_ms": 364,
+          "lcp_ms": 1148,
+          "performance": 96,
+          "si_ms": 810,
+          "tbt_ms": 111
+        },
+        "lighthouse_version": "13.6.0",
+        "origin_field": null,
+        "strategy": "desktop",
+        "url": "https://arbcentrix.com/order-fulfillment-management"
+      }
+    ]
+  },
+  "query_page": [
+    {
+      "branded": true,
+      "clicks": 20,
+      "ctr": 0.3774,
+      "impressions": 53,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 1.02,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 3,
+      "ctr": 0.0577,
+      "impressions": 52,
+      "intent": null,
+      "page": "https://arbcentrix.com/about",
+      "position": 1.04,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 2,
+      "ctr": 0.0385,
+      "impressions": 52,
+      "intent": null,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1.04,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 48,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1.12,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 47,
+      "intent": null,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1.04,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 41,
+      "intent": null,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1.05,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 20,
+      "intent": null,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1.1,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 6,
+      "ctr": 0.3158,
+      "impressions": 19,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 9.53,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 17,
+      "intent": null,
+      "page": "https://arbcentrix.com/about",
+      "position": 2.82,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": true,
+      "clicks": 1,
+      "ctr": 0.0588,
+      "impressions": 17,
+      "intent": null,
+      "page": "https://arbcentrix.com/locations",
+      "position": 4.18,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": true,
+      "clicks": 1,
+      "ctr": 0.0625,
+      "impressions": 16,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 2.75,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 12,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 47.83,
+      "query": "arbnerfg"
+    },
+    {
+      "branded": false,
+      "clicks": 2,
+      "ctr": 0.1667,
+      "impressions": 12,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 3.92,
+      "query": "savya financial center hiring"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 11,
+      "intent": null,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 4.09,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 9,
+      "intent": null,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 4.22,
+      "query": "dennis ty"
+    },
+    {
+      "branded": true,
+      "clicks": 2,
+      "ctr": 0.25,
+      "impressions": 8,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 1.12,
+      "query": "arbcentrix corp"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 8,
+      "intent": null,
+      "page": "https://arbcentrix.com/about",
+      "position": 1.38,
+      "query": "arbcentrix corp"
+    },
+    {
+      "branded": true,
+      "clicks": 1,
+      "ctr": 0.125,
+      "impressions": 8,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1.88,
+      "query": "arbcentrix corp"
+    },
+    {
+      "branded": true,
+      "clicks": 1,
+      "ctr": 0.125,
+      "impressions": 8,
+      "intent": null,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1.0,
+      "query": "arbcentrix corp"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 7,
+      "intent": null,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1.0,
+      "query": "arbcentrix corp"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 7,
+      "intent": null,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1.0,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 6,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 6.0,
+      "query": "absentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 5,
+      "intent": null,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1.0,
+      "query": "arbcentrix corp"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 5,
+      "intent": null,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1.0,
+      "query": "arbcentrix corp"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 4,
+      "intent": null,
+      "page": "https://arbcentrix.com/accounting-services",
+      "position": 1.0,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 4,
+      "intent": null,
+      "page": "https://arbcentrix.com/insights",
+      "position": 1.0,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 4,
+      "intent": null,
+      "page": "https://arbcentrix.com/case-study",
+      "position": 34.75,
+      "query": "arcainc.us"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 3,
+      "intent": null,
+      "page": "https://arbcentrix.com/client-accounting-services",
+      "position": 1.0,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 3,
+      "intent": null,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1.0,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 2,
+      "intent": null,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 37.5,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 2,
+      "intent": null,
+      "page": "https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+      "position": 8.5,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 2,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 1.0,
+      "query": "how to contact them"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 2,
+      "intent": null,
+      "page": "https://arbcentrix.com/locations",
+      "position": 5.5,
+      "query": "how to contact them"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/about",
+      "position": 6.0,
+      "query": "address"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/locations",
+      "position": 5.0,
+      "query": "address"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 1.0,
+      "query": "andrei ty"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 53.0,
+      "query": "arb inc"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/about",
+      "position": 58.0,
+      "query": "arb inc"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/insights",
+      "position": 1.0,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/kevin-mairs",
+      "position": 1.0,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 1.0,
+      "query": "arbcentrix"
+    },
+    {
+      "branded": true,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1.0,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 55.0,
+      "query": "arbitech"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 3.0,
+      "query": "arcbright"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 5.0,
+      "query": "give me more"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1.0,
+      "query": "hiring accountant"
+    },
+    {
+      "branded": false,
+      "clicks": 1,
+      "ctr": 1.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1.0,
+      "query": "job openings"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 2.0,
+      "query": "job seeker"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/tax",
+      "position": 14.0,
+      "query": "kibrann llc"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/maan-sacdalan",
+      "position": 8.0,
+      "query": "maan bautista"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 5.0,
+      "query": "savya financial center"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/careers",
+      "position": 6.0,
+      "query": "savya financial center arca south"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/",
+      "position": 3.0,
+      "query": "what is their reputation"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/about",
+      "position": 2.0,
+      "query": "what is their reputation"
+    },
+    {
+      "branded": false,
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 1,
+      "intent": null,
+      "page": "https://arbcentrix.com/trust-center",
+      "position": 5.0,
+      "query": "what is their reputation"
+    }
+  ],
+  "runs": {
+    "since": "2026-11-29T22:44:01+00:00",
+    "suspicious": [],
+    "tasks": {
+      "daily": {
+        "errors": 0,
+        "expected": 7,
+        "last_run": "2026-12-06T22:15:20+00:00",
+        "missing": 0,
+        "not_closed": 0,
+        "ok": 7,
+        "runs": 7,
+        "task": "SEO daily watch"
+      },
+      "monthly": {
+        "errors": 0,
+        "expected": null,
+        "last_run": "2026-12-02T23:44:44+00:00",
+        "missing": null,
+        "not_closed": 0,
+        "ok": 1,
+        "runs": 1,
+        "task": "SEO monthly report"
+      },
+      "watch": {
+        "errors": 0,
+        "expected": 42,
+        "last_run": "2026-12-06T20:27:54+00:00",
+        "missing": 0,
+        "not_closed": 0,
+        "ok": 42,
+        "runs": 42,
+        "task": "SEO publish watch"
+      },
+      "weekly": {
+        "errors": 0,
+        "expected": 1,
+        "last_run": "2026-11-29T22:44:42+00:00",
+        "missing": 0,
+        "not_closed": 0,
+        "ok": 1,
+        "runs": 1,
+        "task": "SEO weekly report"
+      }
+    }
+  },
+  "site_health": {
+    "crawled_at": "2026-12-06T22:15:20+00:00",
+    "findings_by_rule": {
+      "canonical_changed": 21,
+      "h1_missing": 7,
+      "h1_multiple": 38,
+      "noindex_added": 2,
+      "not_in_sitemap": 19,
+      "orphan_page": 31,
+      "thin_content": 5,
+      "title_meta_regression": 83
+    },
+    "open_alerts": 47,
+    "pages_crawled": 83
+  },
+  "windows": {
+    "28d": [
+      "2026-11-06",
+      "2026-12-03"
+    ],
+    "28d_last_year": [
+      "2025-11-07",
+      "2025-12-04"
+    ],
+    "7d": [
+      "2026-11-27",
+      "2026-12-03"
+    ],
+    "prev_28d": [
+      "2026-10-09",
+      "2026-11-05"
+    ],
+    "prev_7d": [
+      "2026-11-20",
+      "2026-11-26"
+    ]
+  }
+}
