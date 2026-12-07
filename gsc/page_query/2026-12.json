@@ -1,8 +1,9 @@
 {
   "days": {
-    "2026-12-01": "2026-12-06T22:43:58+00:00",
-    "2026-12-02": "2026-12-06T22:43:58+00:00",
-    "2026-12-03": "2026-12-06T22:43:58+00:00"
+    "2026-12-01": "2026-12-07T22:13:27+00:00",
+    "2026-12-02": "2026-12-07T22:13:27+00:00",
+    "2026-12-03": "2026-12-07T22:13:27+00:00",
+    "2026-12-04": "2026-12-07T22:13:27+00:00"
   },
   "rows": [
     {
@@ -396,6 +397,54 @@
       "page": "https://arbcentrix.com/ystevie-ty",
       "position": 6.33,
       "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 36,
+      "query": "arb call facilities"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/",
+      "position": 50.5,
+      "query": "arb enterprises"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 4,
+      "query": "when was this post posted"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 6,
+      "query": "savya financial center hiring"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/operations-specialist",
+      "position": 3,
+      "query": "when was this post posted"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/tax",
+      "position": 48.33,
+      "query": "xena facilo"
     }
   ]
 }
