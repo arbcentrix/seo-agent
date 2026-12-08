@@ -4,8 +4,9 @@
     "2026-12-02": "2026-12-05T22:13:31+00:00",
     "2026-12-03": "2026-12-06T22:43:59+00:00",
     "2026-12-04": "2026-12-07T22:13:29+00:00",
-    "2026-12-05": "2026-12-07T22:13:29+00:00",
-    "2026-12-06": "2026-12-07T22:13:29+00:00"
+    "2026-12-05": "2026-12-08T22:13:33+00:00",
+    "2026-12-06": "2026-12-08T22:13:33+00:00",
+    "2026-12-07": "2026-12-08T22:13:33+00:00"
   },
   "rows": [
     {
@@ -217,15 +218,6 @@
     },
     {
       "date": "2026-12-04",
-      "engagedSessions": 3,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 5,
-      "totalUsers": 5
-    },
-    {
-      "date": "2026-12-04",
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/",
@@ -250,6 +242,15 @@
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "2026-12-04",
+      "engagedSessions": 3,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 5,
+      "totalUsers": 5
     },
     {
       "date": "2026-12-05",
@@ -311,6 +312,60 @@
       "keyEvents": 0,
       "landingPage": "/locations",
       "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-07",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-07",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-07",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-07",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-07",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/case-study",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 2,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-07",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
     }
