@@ -2,9 +2,10 @@
   "days": {
     "2026-12-01": "2026-12-07T22:13:27+00:00",
     "2026-12-02": "2026-12-08T22:13:31+00:00",
-    "2026-12-03": "2026-12-08T22:13:31+00:00",
-    "2026-12-04": "2026-12-08T22:13:31+00:00",
-    "2026-12-05": "2026-12-08T22:13:31+00:00"
+    "2026-12-03": "2026-12-09T22:13:37+00:00",
+    "2026-12-04": "2026-12-09T22:13:37+00:00",
+    "2026-12-05": "2026-12-09T22:13:37+00:00",
+    "2026-12-06": "2026-12-09T22:13:37+00:00"
   },
   "rows": [
     {
@@ -80,38 +81,6 @@
       "query": "arbcentrix philippines"
     },
     {
-      "clicks": 1,
-      "date": "2026-12-01",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-01",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 2,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-02",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-02",
-      "impressions": 5,
-      "page": "https://arbcentrix.com/",
-      "position": 32.2,
-      "query": "arbcentrix philippines"
-    },
-    {
       "clicks": 0,
       "date": "2026-12-02",
       "impressions": 1,
@@ -130,14 +99,6 @@
     {
       "clicks": 0,
       "date": "2026-12-02",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/about",
-      "position": 9,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-02",
       "impressions": 1,
       "page": "https://arbcentrix.com/careers",
       "position": 1,
@@ -146,34 +107,10 @@
     {
       "clicks": 0,
       "date": "2026-12-02",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/careers",
-      "position": 3.5,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-02",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/growth-marketing-officer",
-      "position": 37.5,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-02",
       "impressions": 1,
       "page": "https://arbcentrix.com/locations",
       "position": 1,
       "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-02",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/locations",
-      "position": 18,
-      "query": "arbcentrix philippines"
     },
     {
       "clicks": 0,
@@ -214,6 +151,70 @@
       "page": "https://arbcentrix.com/recruitment-and-onboarding",
       "position": 1,
       "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/careers",
+      "position": 3.5,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 37.5,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/about",
+      "position": 9,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/locations",
+      "position": 18,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-02",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/",
+      "position": 32.2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
     },
     {
       "clicks": 1,
@@ -556,6 +557,70 @@
       "date": "2026-12-05",
       "impressions": 1,
       "page": "https://arbcentrix.com/services",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 48,
+      "query": "arbnerfg"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-06",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
       "position": 1,
       "query": "arbcentrix"
     }

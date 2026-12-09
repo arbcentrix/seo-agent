@@ -5,8 +5,9 @@
     "2026-12-03": "2026-12-06T22:43:59+00:00",
     "2026-12-04": "2026-12-07T22:13:29+00:00",
     "2026-12-05": "2026-12-08T22:13:33+00:00",
-    "2026-12-06": "2026-12-08T22:13:33+00:00",
-    "2026-12-07": "2026-12-08T22:13:33+00:00"
+    "2026-12-06": "2026-12-09T22:13:40+00:00",
+    "2026-12-07": "2026-12-09T22:13:40+00:00",
+    "2026-12-08": "2026-12-09T22:13:40+00:00"
   },
   "rows": [
     {
@@ -263,6 +264,15 @@
     },
     {
       "date": "2026-12-05",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/tax",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-05",
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/insights/growth-shows-up-in-the-details",
@@ -278,15 +288,6 @@
       "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 2,
       "totalUsers": 2
-    },
-    {
-      "date": "2026-12-05",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/tax",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 1,
-      "totalUsers": 1
     },
     {
       "date": "2026-12-06",
@@ -366,6 +367,78 @@
       "keyEvents": 0,
       "landingPage": "/locations",
       "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "",
+      "sessionDefaultChannelGroup": "Unassigned",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 8,
+      "totalUsers": 8
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 3,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/case-study",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/insights/metrics-that-matter",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/services",
+      "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 1,
       "totalUsers": 1
     }
