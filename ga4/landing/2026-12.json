@@ -6,8 +6,9 @@
     "2026-12-04": "2026-12-07T22:13:29+00:00",
     "2026-12-05": "2026-12-08T22:13:33+00:00",
     "2026-12-06": "2026-12-09T22:13:40+00:00",
-    "2026-12-07": "2026-12-09T22:13:40+00:00",
-    "2026-12-08": "2026-12-09T22:13:40+00:00"
+    "2026-12-07": "2026-12-10T22:13:36+00:00",
+    "2026-12-08": "2026-12-10T22:13:36+00:00",
+    "2026-12-09": "2026-12-10T22:13:36+00:00"
   },
   "rows": [
     {
@@ -374,17 +375,8 @@
       "date": "2026-12-08",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "",
+      "landingPage": "(not set)",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-08",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "",
-      "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 1,
       "totalUsers": 1
     },
@@ -399,7 +391,7 @@
     },
     {
       "date": "2026-12-08",
-      "engagedSessions": 1,
+      "engagedSessions": 2,
       "keyEvents": 0,
       "landingPage": "/about",
       "sessionDefaultChannelGroup": "Organic Search",
@@ -417,7 +409,7 @@
     },
     {
       "date": "2026-12-08",
-      "engagedSessions": 0,
+      "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/case-study",
       "sessionDefaultChannelGroup": "Organic Search",
@@ -434,11 +426,38 @@
       "totalUsers": 1
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
+      "engagedSessions": 3,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 5,
+      "totalUsers": 5
+    },
+    {
+      "date": "2026-12-09",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 4,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-09",
       "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "/services",
-      "sessionDefaultChannelGroup": "Unassigned",
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 2,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-09",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/tax",
+      "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
     }
