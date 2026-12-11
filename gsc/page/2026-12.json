@@ -4,9 +4,10 @@
     "2026-12-02": "2026-12-08T22:13:31+00:00",
     "2026-12-03": "2026-12-09T22:13:37+00:00",
     "2026-12-04": "2026-12-10T22:13:34+00:00",
-    "2026-12-05": "2026-12-10T22:13:34+00:00",
-    "2026-12-06": "2026-12-10T22:13:34+00:00",
-    "2026-12-07": "2026-12-10T22:13:34+00:00"
+    "2026-12-05": "2026-12-11T22:13:44+00:00",
+    "2026-12-06": "2026-12-11T22:13:44+00:00",
+    "2026-12-07": "2026-12-11T22:13:44+00:00",
+    "2026-12-08": "2026-12-11T22:13:44+00:00"
   },
   "rows": [
     {
@@ -262,6 +263,48 @@
       "position": 2.29
     },
     {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 8
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/insights/growth-shows-up-in-the-details",
+      "position": 3
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/maan-sacdalan",
+      "position": 10
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/tax",
+      "position": 48.33
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-04",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/",
+      "position": 28.6
+    },
+    {
       "clicks": 1,
       "date": "2026-12-01",
       "impressions": 13,
@@ -297,6 +340,20 @@
       "position": 1.73
     },
     {
+      "clicks": 1,
+      "date": "2026-12-04",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/operations-specialist",
+      "position": 2.67
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-04",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/careers",
+      "position": 5.2
+    },
+    {
       "clicks": 2,
       "date": "2026-12-03",
       "impressions": 13,
@@ -309,62 +366,6 @@
       "impressions": 18,
       "page": "https://arbcentrix.com/careers",
       "position": 3.28
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-04",
-      "impressions": 5,
-      "page": "https://arbcentrix.com/",
-      "position": 28.6
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-04",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/about",
-      "position": 6
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-04",
-      "impressions": 5,
-      "page": "https://arbcentrix.com/careers",
-      "position": 5.2
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-04",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/digital-transformation",
-      "position": 8
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-04",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/insights/growth-shows-up-in-the-details",
-      "position": 3
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-04",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/maan-sacdalan",
-      "position": 10
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-04",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/operations-specialist",
-      "position": 2.67
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-04",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/tax",
-      "position": 48.33
     },
     {
       "clicks": 0,
@@ -645,6 +646,97 @@
       "impressions": 2,
       "page": "https://arbcentrix.com/ystevie-ty",
       "position": 10.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 8,
+      "page": "https://arbcentrix.com/",
+      "position": 10.38
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/about",
+      "position": 1
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-08",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 62
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/kevin-mairs",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/operations-specialist",
+      "position": 3
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/remote-auditor",
+      "position": 7
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/tax",
+      "position": 10.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/trust-center",
+      "position": 4.5
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-08",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/ystevie-ty",
+      "position": 1
     },
     {
       "clicks": 4,
