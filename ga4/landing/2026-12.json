@@ -8,8 +8,9 @@
     "2026-12-06": "2026-12-09T22:13:40+00:00",
     "2026-12-07": "2026-12-10T22:13:36+00:00",
     "2026-12-08": "2026-12-11T22:13:46+00:00",
-    "2026-12-09": "2026-12-11T22:13:46+00:00",
-    "2026-12-10": "2026-12-11T22:13:46+00:00"
+    "2026-12-09": "2026-12-12T22:13:25+00:00",
+    "2026-12-10": "2026-12-12T22:13:25+00:00",
+    "2026-12-11": "2026-12-12T22:13:25+00:00"
   },
   "rows": [
     {
@@ -383,20 +384,11 @@
     },
     {
       "date": "2026-12-08",
-      "engagedSessions": 2,
+      "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "/",
+      "landingPage": "/insights/metrics-that-matter",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 8,
-      "totalUsers": 8
-    },
-    {
-      "date": "2026-12-08",
-      "engagedSessions": 2,
-      "keyEvents": 0,
-      "landingPage": "/about",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 3,
+      "sessions": 1,
       "totalUsers": 1
     },
     {
@@ -419,11 +411,20 @@
     },
     {
       "date": "2026-12-08",
-      "engagedSessions": 0,
+      "engagedSessions": 2,
       "keyEvents": 0,
-      "landingPage": "/insights/metrics-that-matter",
+      "landingPage": "/",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 1,
+      "sessions": 8,
+      "totalUsers": 8
+    },
+    {
+      "date": "2026-12-08",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 3,
       "totalUsers": 1
     },
     {
@@ -530,6 +531,159 @@
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/tax",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 8,
+      "totalUsers": 8
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/audit",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/contact",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/customer-care",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/digital-transformation",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/go-to-market-strategy-and-business-development",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/order-fulfillment-management",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/privacy-policy",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/property-management",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/services",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-11",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/trust-center",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1

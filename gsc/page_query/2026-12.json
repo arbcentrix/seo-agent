@@ -5,9 +5,10 @@
     "2026-12-03": "2026-12-09T22:13:37+00:00",
     "2026-12-04": "2026-12-10T22:13:34+00:00",
     "2026-12-05": "2026-12-11T22:13:44+00:00",
-    "2026-12-06": "2026-12-11T22:13:44+00:00",
-    "2026-12-07": "2026-12-11T22:13:44+00:00",
-    "2026-12-08": "2026-12-11T22:13:44+00:00"
+    "2026-12-06": "2026-12-12T22:13:23+00:00",
+    "2026-12-07": "2026-12-12T22:13:23+00:00",
+    "2026-12-08": "2026-12-12T22:13:23+00:00",
+    "2026-12-09": "2026-12-12T22:13:23+00:00"
   },
   "rows": [
     {
@@ -395,60 +396,20 @@
       "query": "xena facilo"
     },
     {
-      "clicks": 1,
-      "date": "2026-12-01",
+      "clicks": 0,
+      "date": "2026-12-05",
       "impressions": 1,
       "page": "https://arbcentrix.com/",
       "position": 1,
       "query": "arbcentrix"
     },
     {
-      "clicks": 1,
-      "date": "2026-12-01",
+      "clicks": 0,
+      "date": "2026-12-05",
       "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 2,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-02",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-03",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix corp"
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-03",
-      "impressions": 3,
       "page": "https://arbcentrix.com/",
       "position": 2,
       "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-03",
-      "impressions": 4,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-03",
-      "impressions": 4,
-      "page": "https://arbcentrix.com/about",
-      "position": 1,
-      "query": "arbcentrix"
     },
     {
       "clicks": 0,
@@ -457,22 +418,6 @@
       "page": "https://arbcentrix.com/",
       "position": 63,
       "query": "arb inc"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-05",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-05",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 2,
-      "query": "arbcentrix philippines"
     },
     {
       "clicks": 0,
@@ -559,6 +504,62 @@
       "date": "2026-12-05",
       "impressions": 1,
       "page": "https://arbcentrix.com/services",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-01",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-02",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-03",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-03",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-03",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-03",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/about",
       "position": 1,
       "query": "arbcentrix"
     },
@@ -745,6 +746,70 @@
       "page": "https://arbcentrix.com/ystevie-ty",
       "position": 1,
       "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-09",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/",
+      "position": 11,
+      "query": "aarb marketing and services"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-09",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-09",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 55,
+      "query": "arbnerfg"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-09",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-09",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-09",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-09",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix corp"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-09",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix corp"
     }
   ]
 }
