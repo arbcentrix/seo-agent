@@ -10,8 +10,9 @@
     "2026-12-08": "2026-12-11T22:13:46+00:00",
     "2026-12-09": "2026-12-12T22:13:25+00:00",
     "2026-12-10": "2026-12-13T22:43:37+00:00",
-    "2026-12-11": "2026-12-13T22:43:37+00:00",
-    "2026-12-12": "2026-12-13T22:43:37+00:00"
+    "2026-12-11": "2026-12-14T22:13:38+00:00",
+    "2026-12-12": "2026-12-14T22:13:38+00:00",
+    "2026-12-13": "2026-12-14T22:13:38+00:00"
   },
   "rows": [
     {
@@ -466,47 +467,11 @@
     },
     {
       "date": "2026-12-10",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 76,
-      "totalUsers": 76
-    },
-    {
-      "date": "2026-12-10",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 2,
-      "totalUsers": 2
-    },
-    {
-      "date": "2026-12-10",
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/about",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-10",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/about",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-10",
-      "engagedSessions": 2,
-      "keyEvents": 0,
-      "landingPage": "/kevin-mairs",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 2,
       "totalUsers": 1
     },
     {
@@ -534,6 +499,42 @@
       "landingPage": "/tax",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-10",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 76,
+      "totalUsers": 76
+    },
+    {
+      "date": "2026-12-10",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-10",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-10",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/kevin-mairs",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 2,
       "totalUsers": 1
     },
     {
@@ -731,6 +732,87 @@
       "keyEvents": 0,
       "landingPage": "/loss-prevention",
       "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "(not set)",
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 4,
+      "totalUsers": 4
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/case-study/when-every-week-felt-like-walking-a-tightrope-how-one-company-found-financial-solid-ground",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/insights/growth-shows-up-in-the-details",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
     }
