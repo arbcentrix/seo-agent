@@ -12,8 +12,9 @@
     "2026-12-10": "2026-12-13T22:43:37+00:00",
     "2026-12-11": "2026-12-14T22:13:38+00:00",
     "2026-12-12": "2026-12-15T22:13:29+00:00",
-    "2026-12-13": "2026-12-15T22:13:29+00:00",
-    "2026-12-14": "2026-12-15T22:13:29+00:00"
+    "2026-12-13": "2026-12-16T22:13:44+00:00",
+    "2026-12-14": "2026-12-16T22:13:44+00:00",
+    "2026-12-15": "2026-12-16T22:13:44+00:00"
   },
   "rows": [
     {
@@ -702,12 +703,12 @@
     },
     {
       "date": "2026-12-12",
-      "engagedSessions": 2,
+      "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 5,
-      "totalUsers": 5
+      "landingPage": "/loss-prevention",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
     },
     {
       "date": "2026-12-12",
@@ -729,12 +730,12 @@
     },
     {
       "date": "2026-12-12",
-      "engagedSessions": 0,
+      "engagedSessions": 2,
       "keyEvents": 0,
-      "landingPage": "/loss-prevention",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 5,
+      "totalUsers": 5
     },
     {
       "date": "2026-12-13",
@@ -912,6 +913,51 @@
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/terms",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-15",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 6,
+      "totalUsers": 6
+    },
+    {
+      "date": "2026-12-15",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-15",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-15",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/insights/building-resilient-teams-remotely-a-strategy-guide-for-cpa-firms",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-15",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/recruitment-and-onboarding",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
