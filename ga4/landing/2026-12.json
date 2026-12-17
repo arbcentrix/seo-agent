@@ -13,8 +13,9 @@
     "2026-12-11": "2026-12-14T22:13:38+00:00",
     "2026-12-12": "2026-12-15T22:13:29+00:00",
     "2026-12-13": "2026-12-16T22:13:44+00:00",
-    "2026-12-14": "2026-12-16T22:13:44+00:00",
-    "2026-12-15": "2026-12-16T22:13:44+00:00"
+    "2026-12-14": "2026-12-17T22:13:31+00:00",
+    "2026-12-15": "2026-12-17T22:13:31+00:00",
+    "2026-12-16": "2026-12-17T22:13:31+00:00"
   },
   "rows": [
     {
@@ -748,33 +749,6 @@
     },
     {
       "date": "2026-12-13",
-      "engagedSessions": 2,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 4,
-      "totalUsers": 4
-    },
-    {
-      "date": "2026-12-13",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-13",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Referral",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-13",
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/careers",
@@ -817,6 +791,33 @@
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-13",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 4,
+      "totalUsers": 4
     },
     {
       "date": "2026-12-14",
@@ -961,6 +962,105 @@
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 5,
+      "totalUsers": 5
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/accounting",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 3,
+      "keyEvents": 0,
+      "landingPage": "/accounting",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 6,
+      "totalUsers": 6
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/audit",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/contact",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/insights/retention-over-recruitment",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/services",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-16",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/tax",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
     }
   ]
 }
