@@ -1,7 +1,7 @@
 {
   "base_url": "https://arbcentrix.com",
   "build_signature": "31bf079bda2a83d6",
-  "fetched_at": "2026-12-17T22:21:55+00:00",
+  "fetched_at": "2026-12-18T00:27:58+00:00",
   "graph": {
     "inlinks": {
       "https://arbcentrix.com/": [
@@ -1962,6 +1962,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Philippines-based teams that work inside your systems and hours: accounting, audit, tax, property management, customer care and more.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -2085,6 +2086,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Arbcentrix",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -2189,6 +2191,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Embedded accountants for month-end close and reporting, working in your systems and US hours, with CPA-led review checkpoints.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -2237,6 +2240,7 @@
       "canonicals": [
         "https://arbcentrix.com/accounting-services"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"ae03bb7e863d98e675e9e075bea26f66\"",
@@ -2389,6 +2393,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Offshore audit staff who work in your engagements and review process to keep fieldwork moving through busy season.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -2428,6 +2433,7 @@
       "canonicals": [
         "https://arbcentrix.com/careers"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"882baa07eeaa602516188746108c4958\"",
@@ -2572,6 +2578,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "How embedded Arbcentrix teams support accounting, operations and fulfillment work for US clients.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -2615,6 +2622,7 @@
       "canonicals": [
         "https://arbcentrix.com/case-study/business-case-scalable-back-office-optimization-for-u-s-based-telecom-retailer"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"89f475f7292232f0441041403e80cb43\"",
@@ -2707,6 +2715,7 @@
       "canonicals": [
         "https://arbcentrix.com/case-study/the-vendor-dispute-how-evidence-revealed-the-truth"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"85ba9d4ce37d9435e066d86157302efb\"",
@@ -2805,6 +2814,7 @@
       "canonicals": [
         "https://arbcentrix.com/case-study/when-every-week-felt-like-walking-a-tightrope-how-one-company-found-financial-solid-ground"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"59ff7b1edbc882c228560cf0610ec032\"",
@@ -2903,6 +2913,7 @@
       "canonicals": [
         "https://arbcentrix.com/case-study/why-capacity-feels-fragile"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"06d3d1c2eaa6992673bc4db4a577398f\"",
@@ -2995,6 +3006,7 @@
       "canonicals": [
         "https://arbcentrix.com/client-accounting-services"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"facee1cf5b75313cbc278f174495277e\"",
@@ -3080,6 +3092,7 @@
       "canonicals": [
         "https://arbcentrix.com/compliance-operations-specialist"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"13b8ce43f1bfa77648f5d60f7b60fbe3\"",
@@ -3216,6 +3229,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Tell us what you need and book a call with the Arbcentrix team.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -3321,6 +3335,7 @@
       "last_modified": "Mon, 14 Dec 2026 08:00:29 GMT",
       "meta_description": "Dedicated representatives and AI chatbots for donor, member and customer support across phone, email and chat.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -3428,6 +3443,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Specialists who build donation pages, email campaigns and automations in Engaging Networks and other nonprofit platforms.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -3528,6 +3544,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "ICP research, prospecting, appointment setting and CRM management by a dedicated business development team.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -3565,6 +3582,7 @@
       "canonicals": [
         "https://arbcentrix.com/growth-marketing-officer"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"cf424aa202916c96772961b1be9652a9\"",
@@ -3706,6 +3724,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Articles on capacity, offshoring, compliance and scaling for accounting firms and growing US businesses.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -3748,6 +3767,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/automation-without-anxiety"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"a00486a69234165c8359ea1344b9be92\"",
@@ -3842,6 +3862,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/bridging-the-talent-gap"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"7472eb006d508c6569db898ced7be780\"",
@@ -3938,6 +3959,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/building-resilient-teams-remotely-a-strategy-guide-for-cpa-firms"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"8c91e265f9ba062acd21e9432308392b\"",
@@ -4028,6 +4050,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/burnout-in-the-numbers-business"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"6ff5e528c1b1772fcbb8418149c72a54\"",
@@ -4118,6 +4141,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/capacity-planning"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"6e900c0357a4f8ff92dbf283a1592a59\"",
@@ -4211,6 +4235,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/client-experience-upgrade"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"c5d9caf98b5f1981e45054ba714e05bb\"",
@@ -4306,6 +4331,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/compliance-at-scale-offshore-teams-and-the-new-tax-law-landscape"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"12d8b382d868baa28f82fcdb94c3727a\"",
@@ -4396,6 +4422,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/data-driven-accounting"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"6ddf1c4cf848a8f485fccef04bc7b5a7\"",
@@ -4490,6 +4517,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/future-proofing-your-cpa-firm"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"6bd08dbce9eee19ae0fad307d9a33685\"",
@@ -4580,6 +4608,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/growth-shows-up-in-the-details"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"44144c4918079de876d44ee3df98e234\"",
@@ -4678,6 +4707,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/how-leading-cpa-firms-stay-compliant-without-burning-out-their-teams"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"17f5b4cbb5b2058d34974f3e9323095d\"",
@@ -4768,6 +4798,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/metrics-that-matter"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"1372f7739f1d1e136067c18b35dbf9a5\"",
@@ -4862,6 +4893,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/offshoring-myths-debunked"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"79f14391dffb4b0c754038c3cc0eba09\"",
@@ -4952,6 +4984,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/people-tech"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"3c2f9b49439d52673d1432fae216da2a\"",
@@ -5047,6 +5080,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/reinventing-the-partner-role"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"1ed0f79788b932bef578d0f4d7580f07\"",
@@ -5142,6 +5176,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/retention-over-recruitment"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"44dc1c8a79da20da20396a14f0f90165\"",
@@ -5232,6 +5267,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/retention-starts-with-respect"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"07e4b479dbcf144de27263bf8b892088\"",
@@ -5325,6 +5361,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/silent-attrition"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"db37919f3a5e144921e2f45aa551aa5d\"",
@@ -5415,6 +5452,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/smarter-business-scaling-beyond-headcount"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"c54f7f59cc17f93b16168617bc48e729\"",
@@ -5513,6 +5551,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/solving-the-capacity-crunch-a-scalable-offshore-staffing-solution-for-cpa-firms"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"a90d1dbab953a9e5e2f0b4578a3c8421\"",
@@ -5604,6 +5643,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/supporting-cpa-firms-in-maintaining-real-time-audit-continuity"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"c0d102cd2bf9014ce826228f8b9c83c7\"",
@@ -5701,6 +5741,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/the-advisory-advantage"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"c08bc7b5bf36fc4840df5a17dae2e160\"",
@@ -5795,6 +5836,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/the-modern-cpa-tech-stack"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"1d773847080b427ecba8f0aa1b7350bc\"",
@@ -5889,6 +5931,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/the-price-of-delay"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"054e4d4ddabcc6b39fabff764d2ce5e3\"",
@@ -5979,6 +6022,7 @@
       "canonicals": [
         "https://arbcentrix.com/insights/what-top-cpa-firms-are-doing-differently"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"16ad63801f7862efc0c8cdc3d655b9d5\"",
@@ -6069,6 +6113,7 @@
       "canonicals": [
         "https://arbcentrix.com/it-services"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"b1b961457d61d93dad38c1e1d74075ec\"",
@@ -6168,6 +6213,7 @@
       "canonicals": [
         "https://arbcentrix.com/kevin-mairs"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"19d5c5320eaa2584374e2af4582a6643\"",
@@ -6253,6 +6299,7 @@
       "canonicals": [
         "https://arbcentrix.com/locations"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"a18b901d3074d88950975dd818d3a8a6\"",
@@ -6345,6 +6392,7 @@
       "canonicals": [
         "https://arbcentrix.com/loss-prevention"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"be39b4fa1904c15b3d76d99e9d94e42e\"",
@@ -6442,6 +6490,7 @@
       "canonicals": [
         "https://arbcentrix.com/maan-sacdalan"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"17c774d010e70015c05d052f10ee8b69\"",
@@ -6518,6 +6567,7 @@
       "canonicals": [
         "https://arbcentrix.com/newsletter"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"92fe4d9b8a424f97fcb88eab8a665ade\"",
@@ -6586,6 +6636,7 @@
       "canonicals": [
         "https://arbcentrix.com/onboarding-specialist"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"de3d82ac3390ccca241b23fd42f80ad9\"",
@@ -6670,6 +6721,7 @@
       "canonicals": [
         "https://arbcentrix.com/operations-specialist"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"74f6a24219baa68287f8234d6305239a\"",
@@ -6824,6 +6876,7 @@
       "last_modified": "Mon, 14 Dec 2026 08:27:48 GMT",
       "meta_description": "Back-office order entry, wireless activation, returns and production order support, embedded in your systems.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -6860,6 +6913,7 @@
       "canonicals": [
         "https://arbcentrix.com/privacy-policy"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"0dd6f24ac64aa8049d18bbd64444eff9\"",
@@ -7014,6 +7068,7 @@
       "last_modified": "Mon, 14 Dec 2026 08:27:43 GMT",
       "meta_description": "Dedicated teams for resident support, leasing, maintenance coordination and property accounting, inside your PM software.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -7125,6 +7180,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Sourcing, screening, scheduling and onboarding execution embedded in your HR process and hiring systems.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -7162,6 +7218,7 @@
       "canonicals": [
         "https://arbcentrix.com/remote-auditor"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"69faffd46c873906f9a7b7f0740222bb\"",
@@ -7313,6 +7370,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Accounting, audit, tax, property management, customer care, fulfillment, recruitment and go-to-market teams embedded in your operations.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -7417,6 +7475,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Tax preparers and reviewers who work in your software and deadlines, adding busy-season capacity without new US hires.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -7453,6 +7512,7 @@
       "canonicals": [
         "https://arbcentrix.com/terms"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"a5c25b6d1dd0d18d6c1359616eebdddb\"",
@@ -7547,6 +7607,7 @@
       "canonicals": [
         "https://arbcentrix.com/trust-center"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"33a6168eefc7e362d64838f6cbbd9047\"",
@@ -7637,6 +7698,7 @@
       "canonicals": [
         "https://arbcentrix.com/ystevie-ty"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"379af519e15785be36c2646928bd0a4b\"",
@@ -7735,6 +7797,7 @@
       "canonicals": [
         "https://arbcentrix.com/"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"1ab63f2230e9e9d69460c23342b4a6e5\"",
@@ -7865,6 +7928,7 @@
       "canonicals": [
         "https://arbcentrix.com/about"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"17cb1b98679bbc0ea157bdb74ff918f7\"",
@@ -7991,6 +8055,7 @@
       "canonicals": [
         "https://arbcentrix.com/accounting"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"c1f5e294d573f53f2f95437723f22f0f\"",
@@ -8099,6 +8164,7 @@
       "canonicals": [
         "https://arbcentrix.com/audit"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"09b770fcbc60916c59636f07f8068c37\"",
@@ -8199,6 +8265,7 @@
       "canonicals": [
         "https://arbcentrix.com/careers"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"882baa07eeaa602516188746108c4958\"",
@@ -8292,6 +8359,7 @@
       "canonicals": [
         "https://arbcentrix.com/contact"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"67d0a16df697b5cbf567a358cd15de0d\"",
@@ -8392,6 +8460,7 @@
       "canonicals": [
         "https://arbcentrix.com/customer-care"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"7054507b5d6fc463b3ab2bab4123edad\"",
@@ -8507,6 +8576,7 @@
       "canonicals": [
         "https://arbcentrix.com/digital-transformation"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"bea74d34809edeb7e68a33544ef5a8e2\"",
@@ -8610,6 +8680,7 @@
       "canonicals": [
         "https://arbcentrix.com/go-to-market-strategy-and-business-development"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"fe70a5d117174b53fe2942b389f7aee0\"",
@@ -8709,6 +8780,7 @@
       "canonicals": [
         "https://arbcentrix.com/kevin-mairs"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"19d5c5320eaa2584374e2af4582a6643\"",
@@ -8799,6 +8871,7 @@
       "canonicals": [
         "https://arbcentrix.com/locations"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"a18b901d3074d88950975dd818d3a8a6\"",
@@ -8889,6 +8962,7 @@
       "canonicals": [
         "https://arbcentrix.com/maan-sacdalan"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"17c774d010e70015c05d052f10ee8b69\"",
@@ -8986,6 +9060,7 @@
       "canonicals": [
         "https://arbcentrix.com/order-fulfillment-management"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"7e4dd412b87db09a284c3506c4ef5b5a\"",
@@ -9087,6 +9162,7 @@
       "canonicals": [
         "https://arbcentrix.com/privacy-policy"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"0dd6f24ac64aa8049d18bbd64444eff9\"",
@@ -9185,6 +9261,7 @@
       "canonicals": [
         "https://arbcentrix.com/property-management"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"4a7f3257f1c866091dd4a2ad9aa686e8\"",
@@ -9298,6 +9375,7 @@
       "canonicals": [
         "https://arbcentrix.com/recruitment-and-onboarding"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"1a65cee4d7e13ed62fbace632eed3f26\"",
@@ -9409,6 +9487,7 @@
       "canonicals": [
         "https://arbcentrix.com/services"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"70e13928647b40b4d792808bbc843a3f\"",
@@ -9521,6 +9600,7 @@
       "canonicals": [
         "https://arbcentrix.com/tax"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"6b6d701a584378a8f3cf90985e1e7fb0\"",
@@ -9618,6 +9698,7 @@
       "canonicals": [
         "https://arbcentrix.com/terms"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"a5c25b6d1dd0d18d6c1359616eebdddb\"",
@@ -9717,6 +9798,7 @@
       "canonicals": [
         "https://arbcentrix.com/trust-center"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"33a6168eefc7e362d64838f6cbbd9047\"",
@@ -9812,6 +9894,7 @@
       "canonicals": [
         "https://arbcentrix.com/ystevie-ty"
       ],
+      "carried": true,
       "empty_shell": false,
       "error": null,
       "etag": "\"379af519e15785be36c2646928bd0a4b\"",
@@ -9959,5 +10042,17 @@
       "https://arbcentrix.com/insights/silent-attrition"
     ]
   },
-  "truncated": false
+  "truncated": false,
+  "watch": {
+    "build_signature": "31bf079bda2a83d6",
+    "build_signature_before": "31bf079bda2a83d6",
+    "carried": 68,
+    "changed": {},
+    "fetched": 15,
+    "mode": "quiet",
+    "new_pages": [],
+    "not_modified": 15,
+    "reasons": [],
+    "removed_pages": []
+  }
 }
