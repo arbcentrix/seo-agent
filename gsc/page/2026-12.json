@@ -13,9 +13,10 @@
     "2026-12-11": "2026-12-17T22:13:30+00:00",
     "2026-12-12": "2026-12-18T22:13:29+00:00",
     "2026-12-13": "2026-12-19T22:13:48+00:00",
-    "2026-12-14": "2026-12-19T22:13:48+00:00",
-    "2026-12-15": "2026-12-19T22:13:48+00:00",
-    "2026-12-16": "2026-12-19T22:13:48+00:00"
+    "2026-12-14": "2026-12-20T22:13:49+00:00",
+    "2026-12-15": "2026-12-20T22:13:49+00:00",
+    "2026-12-16": "2026-12-20T22:13:49+00:00",
+    "2026-12-17": "2026-12-20T22:13:49+00:00"
   },
   "rows": [
     {
@@ -1027,6 +1028,69 @@
       "position": 1.43
     },
     {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/maan-sacdalan",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/trust-center",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/about",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-13",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/locations",
+      "position": 2
+    },
+    {
       "clicks": 1,
       "date": "2026-12-01",
       "impressions": 13,
@@ -1153,6 +1217,13 @@
       "position": 1.5
     },
     {
+      "clicks": 1,
+      "date": "2026-12-13",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/",
+      "position": 10.2
+    },
+    {
       "clicks": 2,
       "date": "2026-12-03",
       "impressions": 13,
@@ -1165,76 +1236,6 @@
       "impressions": 18,
       "page": "https://arbcentrix.com/careers",
       "position": 3.28
-    },
-    {
-      "clicks": 1,
-      "date": "2026-12-13",
-      "impressions": 5,
-      "page": "https://arbcentrix.com/",
-      "position": 10.2
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/about",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/careers",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 2,
-      "page": "https://arbcentrix.com/digital-transformation",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/growth-marketing-officer",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 4,
-      "page": "https://arbcentrix.com/locations",
-      "position": 2
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/loss-prevention",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/maan-sacdalan",
-      "position": 6
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 3,
-      "page": "https://arbcentrix.com/recruitment-and-onboarding",
-      "position": 1
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-13",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/trust-center",
-      "position": 6
     },
     {
       "clicks": 1,
@@ -1480,6 +1481,83 @@
       "impressions": 1,
       "page": "https://arbcentrix.com/tax",
       "position": 9
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-17",
+      "impressions": 10,
+      "page": "https://arbcentrix.com/",
+      "position": 2.3
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 6,
+      "page": "https://arbcentrix.com/about",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1.6
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/insights",
+      "position": 9
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/it-services",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/kevin-mairs",
+      "position": 3
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-17",
+      "impressions": 9,
+      "page": "https://arbcentrix.com/locations",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1.25
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 2,
+      "page": "https://arbcentrix.com/services",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-17",
+      "impressions": 3,
+      "page": "https://arbcentrix.com/tax",
+      "position": 24.67
     },
     {
       "clicks": 3,
