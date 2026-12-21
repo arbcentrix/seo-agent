@@ -17,8 +17,9 @@
     "2026-12-15": "2026-12-18T22:13:31+00:00",
     "2026-12-16": "2026-12-19T22:13:50+00:00",
     "2026-12-17": "2026-12-20T22:44:02+00:00",
-    "2026-12-18": "2026-12-20T22:44:02+00:00",
-    "2026-12-19": "2026-12-20T22:44:02+00:00"
+    "2026-12-18": "2026-12-21T22:13:55+00:00",
+    "2026-12-19": "2026-12-21T22:13:55+00:00",
+    "2026-12-20": "2026-12-21T22:13:55+00:00"
   },
   "rows": [
     {
@@ -1076,12 +1077,30 @@
     },
     {
       "date": "2026-12-17",
-      "engagedSessions": 5,
+      "engagedSessions": 0,
       "keyEvents": 0,
-      "landingPage": "/",
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-17",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/case-study",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 7,
-      "totalUsers": 6
+      "sessions": 3,
+      "totalUsers": 3
+    },
+    {
+      "date": "2026-12-17",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/operations-specialist",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
     },
     {
       "date": "2026-12-17",
@@ -1112,37 +1131,10 @@
     },
     {
       "date": "2026-12-17",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/careers",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-17",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/case-study",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 3,
-      "totalUsers": 3
-    },
-    {
-      "date": "2026-12-17",
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/locations",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-17",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/operations-specialist",
-      "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
     },
@@ -1154,6 +1146,15 @@
       "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 8,
       "totalUsers": 8
+    },
+    {
+      "date": "2026-12-17",
+      "engagedSessions": 5,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 7,
+      "totalUsers": 6
     },
     {
       "date": "2026-12-18",
@@ -1559,6 +1560,105 @@
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 2,
       "totalUsers": 2
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 6,
+      "totalUsers": 6
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/contact",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/insights/growth-shows-up-in-the-details",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/insights/growth-shows-up-in-the-details",
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-20",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 2,
+      "totalUsers": 1
     }
   ]
 }
