@@ -19,8 +19,9 @@
     "2026-12-17": "2026-12-20T22:44:02+00:00",
     "2026-12-18": "2026-12-21T22:13:55+00:00",
     "2026-12-19": "2026-12-22T22:13:45+00:00",
-    "2026-12-20": "2026-12-22T22:13:45+00:00",
-    "2026-12-21": "2026-12-22T22:13:45+00:00"
+    "2026-12-20": "2026-12-23T22:13:34+00:00",
+    "2026-12-21": "2026-12-23T22:13:34+00:00",
+    "2026-12-22": "2026-12-23T22:13:34+00:00"
   },
   "rows": [
     {
@@ -1366,15 +1367,6 @@
     },
     {
       "date": "2026-12-19",
-      "engagedSessions": 4,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 11,
-      "totalUsers": 11
-    },
-    {
-      "date": "2026-12-19",
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/",
@@ -1561,6 +1553,15 @@
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 2,
       "totalUsers": 2
+    },
+    {
+      "date": "2026-12-19",
+      "engagedSessions": 4,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 11,
+      "totalUsers": 11
     },
     {
       "date": "2026-12-20",
@@ -1906,6 +1907,231 @@
     },
     {
       "date": "2026-12-21",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/ystevie-ty",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 4,
+      "totalUsers": 4
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/accounting",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/audit",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/contact",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/customer-care",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/digital-transformation",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/go-to-market-strategy-and-business-development",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/kevin-mairs",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/locations",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/maan-sacdalan",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/order-fulfillment-management",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/privacy-policy",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/property-management",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/recruitment-and-onboarding",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/services",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/tax",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/tax",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/terms",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/trust-center",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-22",
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/ystevie-ty",

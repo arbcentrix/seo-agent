@@ -16,9 +16,10 @@
     "2026-12-14": "2026-12-20T22:44:01+00:00",
     "2026-12-15": "2026-12-21T22:13:54+00:00",
     "2026-12-16": "2026-12-22T22:13:44+00:00",
-    "2026-12-17": "2026-12-22T22:13:44+00:00",
-    "2026-12-18": "2026-12-22T22:13:44+00:00",
-    "2026-12-19": "2026-12-22T22:13:44+00:00"
+    "2026-12-17": "2026-12-23T22:13:33+00:00",
+    "2026-12-18": "2026-12-23T22:13:33+00:00",
+    "2026-12-19": "2026-12-23T22:13:33+00:00",
+    "2026-12-20": "2026-12-23T22:13:33+00:00"
   },
   "rows": [
     {
@@ -1198,6 +1199,22 @@
       "query": "savya financial center hiring"
     },
     {
+      "clicks": 0,
+      "date": "2026-12-16",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 56,
+      "query": "bpo in centris"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-16",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 3,
+      "query": "savya financial center hiring"
+    },
+    {
       "clicks": 1,
       "date": "2026-12-01",
       "impressions": 1,
@@ -1300,22 +1317,6 @@
       "page": "https://arbcentrix.com/",
       "position": 1,
       "query": "arbcentrix corp"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-16",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 56,
-      "query": "bpo in centris"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-16",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 3,
-      "query": "savya financial center hiring"
     },
     {
       "clicks": 0,
@@ -1604,6 +1605,70 @@
       "page": "https://arbcentrix.com/case-study",
       "position": 10,
       "query": "savya financial center arca south"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-20",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-20",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-20",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-20",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/insights/data-driven-accounting",
+      "position": 6,
+      "query": "financial reporting consultants"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-20",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-20",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-20",
+      "impressions": 5,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-20",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/services",
+      "position": 1,
+      "query": "arbcentrix"
     }
   ]
 }
