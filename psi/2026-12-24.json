@@ -1,0 +1,482 @@
+[
+  {
+    "fetched_at": "2026-12-24T22:13:52+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.03,
+      "fcp_ms": 1152,
+      "lcp_ms": 4993,
+      "performance": 74,
+      "si_ms": 4664,
+      "tbt_ms": 252
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/"
+  },
+  {
+    "fetched_at": "2026-12-24T22:14:09+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.001,
+      "fcp_ms": 339,
+      "lcp_ms": 843,
+      "performance": 69,
+      "si_ms": 1916,
+      "tbt_ms": 798
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/"
+  },
+  {
+    "fetched_at": "2026-12-24T22:14:33+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.002,
+      "fcp_ms": 1005,
+      "lcp_ms": 4607,
+      "performance": 84,
+      "si_ms": 1259,
+      "tbt_ms": 18
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/services"
+  },
+  {
+    "fetched_at": "2026-12-24T22:14:43+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.0,
+      "fcp_ms": 310,
+      "lcp_ms": 965,
+      "performance": 99,
+      "si_ms": 447,
+      "tbt_ms": 17
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/services"
+  },
+  {
+    "fetched_at": "2026-12-24T22:14:53+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.0,
+      "fcp_ms": 1129,
+      "lcp_ms": 2770,
+      "performance": 92,
+      "si_ms": 4967,
+      "tbt_ms": 84
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/accounting"
+  },
+  {
+    "fetched_at": "2026-12-24T22:15:06+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.007,
+      "fcp_ms": 379,
+      "lcp_ms": 1465,
+      "performance": 94,
+      "si_ms": 1287,
+      "tbt_ms": 28
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/accounting"
+  },
+  {
+    "fetched_at": "2026-12-24T22:15:19+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.0,
+      "fcp_ms": 1126,
+      "lcp_ms": 2919,
+      "performance": 90,
+      "si_ms": 4912,
+      "tbt_ms": 140
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/audit"
+  },
+  {
+    "fetched_at": "2026-12-24T22:15:31+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.024,
+      "fcp_ms": 373,
+      "lcp_ms": 768,
+      "performance": 95,
+      "si_ms": 1344,
+      "tbt_ms": 150
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/audit"
+  },
+  {
+    "fetched_at": "2026-12-24T22:15:46+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.0,
+      "fcp_ms": 1148,
+      "lcp_ms": 5201,
+      "performance": 78,
+      "si_ms": 4191,
+      "tbt_ms": 40
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/tax"
+  },
+  {
+    "fetched_at": "2026-12-24T22:15:58+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.006,
+      "fcp_ms": 369,
+      "lcp_ms": 806,
+      "performance": 98,
+      "si_ms": 1330,
+      "tbt_ms": 70
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/tax"
+  },
+  {
+    "fetched_at": "2026-12-24T22:16:12+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0,
+      "fcp_ms": 1015,
+      "lcp_ms": 5068,
+      "performance": 80,
+      "si_ms": 3007,
+      "tbt_ms": 80
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/contact"
+  },
+  {
+    "fetched_at": "2026-12-24T22:16:22+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.039,
+      "fcp_ms": 314,
+      "lcp_ms": 1138,
+      "performance": 98,
+      "si_ms": 533,
+      "tbt_ms": 21
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/contact"
+  },
+  {
+    "fetched_at": "2026-12-24T22:16:32+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.001,
+      "fcp_ms": 1135,
+      "lcp_ms": 4512,
+      "performance": 77,
+      "si_ms": 5127,
+      "tbt_ms": 194
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/about"
+  },
+  {
+    "fetched_at": "2026-12-24T22:16:47+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.001,
+      "fcp_ms": 353,
+      "lcp_ms": 807,
+      "performance": 95,
+      "si_ms": 1074,
+      "tbt_ms": 162
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/about"
+  },
+  {
+    "fetched_at": "2026-12-24T22:17:01+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0,
+      "fcp_ms": 946,
+      "lcp_ms": 2212,
+      "performance": 94,
+      "si_ms": 1224,
+      "tbt_ms": 244
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/insights"
+  },
+  {
+    "fetched_at": "2026-12-24T22:17:14+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0,
+      "fcp_ms": 316,
+      "lcp_ms": 896,
+      "performance": 99,
+      "si_ms": 361,
+      "tbt_ms": 7
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/insights"
+  },
+  {
+    "fetched_at": "2026-12-24T22:17:24+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0,
+      "fcp_ms": 959,
+      "lcp_ms": 5835,
+      "performance": 79,
+      "si_ms": 1166,
+      "tbt_ms": 19
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/case-study"
+  },
+  {
+    "fetched_at": "2026-12-24T22:17:36+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0,
+      "fcp_ms": 295,
+      "lcp_ms": 1365,
+      "performance": 96,
+      "si_ms": 544,
+      "tbt_ms": 57
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/case-study"
+  },
+  {
+    "fetched_at": "2026-12-24T22:17:49+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.002,
+      "fcp_ms": 1157,
+      "lcp_ms": 5458,
+      "performance": 79,
+      "si_ms": 3202,
+      "tbt_ms": 48
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/customer-care"
+  },
+  {
+    "fetched_at": "2026-12-24T22:17:59+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.0,
+      "fcp_ms": 762,
+      "lcp_ms": 827,
+      "performance": 99,
+      "si_ms": 854,
+      "tbt_ms": 61
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/customer-care"
+  },
+  {
+    "fetched_at": "2026-12-24T22:18:12+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.014,
+      "fcp_ms": 1146,
+      "lcp_ms": 5041,
+      "performance": 81,
+      "si_ms": 2646,
+      "tbt_ms": 90
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/property-management"
+  },
+  {
+    "fetched_at": "2026-12-24T22:18:23+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.001,
+      "fcp_ms": 362,
+      "lcp_ms": 961,
+      "performance": 99,
+      "si_ms": 742,
+      "tbt_ms": 7
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/property-management"
+  },
+  {
+    "fetched_at": "2026-12-24T22:18:34+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.01,
+      "fcp_ms": 1131,
+      "lcp_ms": 2550,
+      "performance": 97,
+      "si_ms": 2247,
+      "tbt_ms": 14
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/recruitment-and-onboarding"
+  },
+  {
+    "fetched_at": "2026-12-24T22:18:45+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.001,
+      "fcp_ms": 360,
+      "lcp_ms": 735,
+      "performance": 100,
+      "si_ms": 674,
+      "tbt_ms": 10
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/recruitment-and-onboarding"
+  },
+  {
+    "fetched_at": "2026-12-24T22:18:56+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.0,
+      "fcp_ms": 1132,
+      "lcp_ms": 5564,
+      "performance": 78,
+      "si_ms": 3464,
+      "tbt_ms": 24
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/digital-transformation"
+  },
+  {
+    "fetched_at": "2026-12-24T22:19:06+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.001,
+      "fcp_ms": 331,
+      "lcp_ms": 1168,
+      "performance": 92,
+      "si_ms": 905,
+      "tbt_ms": 191
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/digital-transformation"
+  },
+  {
+    "fetched_at": "2026-12-24T22:19:21+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.002,
+      "fcp_ms": 1143,
+      "lcp_ms": 5258,
+      "performance": 79,
+      "si_ms": 3121,
+      "tbt_ms": 79
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/go-to-market-strategy-and-business-development"
+  },
+  {
+    "fetched_at": "2026-12-24T22:19:32+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.01,
+      "fcp_ms": 379,
+      "lcp_ms": 786,
+      "performance": 100,
+      "si_ms": 614,
+      "tbt_ms": 10
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/go-to-market-strategy-and-business-development"
+  },
+  {
+    "fetched_at": "2026-12-24T22:19:43+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.002,
+      "fcp_ms": 1111,
+      "lcp_ms": 4574,
+      "performance": 79,
+      "si_ms": 3027,
+      "tbt_ms": 210
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "mobile",
+    "url": "https://arbcentrix.com/order-fulfillment-management"
+  },
+  {
+    "fetched_at": "2026-12-24T22:19:55+00:00",
+    "field": null,
+    "lab": {
+      "cls": 0.001,
+      "fcp_ms": 360,
+      "lcp_ms": 920,
+      "performance": 99,
+      "si_ms": 723,
+      "tbt_ms": 9
+    },
+    "lighthouse_version": "13.9.0",
+    "origin_field": null,
+    "strategy": "desktop",
+    "url": "https://arbcentrix.com/order-fulfillment-management"
+  }
+]
