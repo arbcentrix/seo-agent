@@ -19,9 +19,10 @@
     "2026-12-17": "2026-12-23T22:13:33+00:00",
     "2026-12-18": "2026-12-24T22:13:49+00:00",
     "2026-12-19": "2026-12-25T22:13:50+00:00",
-    "2026-12-20": "2026-12-25T22:13:50+00:00",
-    "2026-12-21": "2026-12-25T22:13:50+00:00",
-    "2026-12-22": "2026-12-25T22:13:50+00:00"
+    "2026-12-20": "2026-12-26T22:13:38+00:00",
+    "2026-12-21": "2026-12-26T22:13:38+00:00",
+    "2026-12-22": "2026-12-26T22:13:38+00:00",
+    "2026-12-23": "2026-12-26T22:13:38+00:00"
   },
   "rows": [
     {
@@ -1449,6 +1450,30 @@
       "query": "savya financial center hiring"
     },
     {
+      "clicks": 0,
+      "date": "2026-12-19",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 55,
+      "query": "bpo in centris"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-19",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 4,
+      "query": "savya financial center hiring"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-19",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/case-study",
+      "position": 10,
+      "query": "savya financial center arca south"
+    },
+    {
       "clicks": 1,
       "date": "2026-12-01",
       "impressions": 1,
@@ -1583,30 +1608,6 @@
       "page": "https://arbcentrix.com/",
       "position": 1,
       "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-19",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 55,
-      "query": "bpo in centris"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-19",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 4,
-      "query": "savya financial center hiring"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-19",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/case-study",
-      "position": 10,
-      "query": "savya financial center arca south"
     },
     {
       "clicks": 1,
@@ -1855,6 +1856,78 @@
       "page": "https://arbcentrix.com/ystevie-ty",
       "position": 19,
       "query": "dennis ty"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 58,
+      "query": "bpo in centris"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 1,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 4,
+      "query": "savya financial center hiring"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/go-to-market-strategy-and-business-development",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 2,
+      "query": "arbcentrix philippines"
     }
   ]
 }
