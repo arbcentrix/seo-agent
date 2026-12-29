@@ -1,7 +1,7 @@
 {
   "base_url": "https://arbcentrix.com",
   "build_signature": "31bf079bda2a83d6",
-  "fetched_at": "2026-12-29T12:27:59+00:00",
+  "fetched_at": "2026-12-29T16:28:02+00:00",
   "graph": {
     "inlinks": {
       "https://arbcentrix.com/": [
@@ -7370,6 +7370,7 @@
       "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
       "meta_description": "Accounting, audit, tax, property management, customer care, fulfillment, recruitment and go-to-market teams embedded in your operations.",
       "noindex": false,
+      "not_modified": true,
       "redirects": [],
       "robots_meta": "max-image-preview:large",
       "script_srcs": [
@@ -10046,26 +10047,11 @@
     "build_signature": "31bf079bda2a83d6",
     "build_signature_before": "31bf079bda2a83d6",
     "carried": 68,
-    "changed": {
-      "https://arbcentrix.com/services": [
-        "canonicals",
-        "h1",
-        "h2",
-        "has_booking",
-        "has_form",
-        "internal_links",
-        "meta_description",
-        "robots_meta",
-        "status",
-        "title",
-        "tracking_ids",
-        "word_count"
-      ]
-    },
+    "changed": {},
     "fetched": 15,
     "mode": "quiet",
     "new_pages": [],
-    "not_modified": 14,
+    "not_modified": 15,
     "reasons": [],
     "removed_pages": []
   }
