@@ -1,7 +1,7 @@
 {
   "base_url": "https://arbcentrix.com",
   "build_signature": "31bf079bda2a83d6",
-  "fetched_at": "2026-12-29T04:27:52+00:00",
+  "fetched_at": "2026-12-29T08:28:13+00:00",
   "graph": {
     "inlinks": {
       "https://arbcentrix.com/": [
@@ -60,7 +60,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/trust-center",
@@ -121,7 +120,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/trust-center",
@@ -129,13 +127,11 @@
       ],
       "https://arbcentrix.com/accounting": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/audit": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/careers": [
         "https://arbcentrix.com/",
@@ -192,7 +188,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/trust-center",
@@ -266,7 +261,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/trust-center",
@@ -274,18 +268,15 @@
       ],
       "https://arbcentrix.com/customer-care": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/digital-transformation": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/go-to-market-strategy-and-business-development": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/insights/growth-shows-up-in-the-details": [
         "https://arbcentrix.com/insights"
@@ -363,7 +354,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/trust-center",
@@ -374,8 +364,7 @@
       ],
       "https://arbcentrix.com/order-fulfillment-management": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/privacy-policy": [
         "https://arbcentrix.com/",
@@ -433,7 +422,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/trust-center",
@@ -441,13 +429,11 @@
       ],
       "https://arbcentrix.com/property-management": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/recruitment-and-onboarding": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/services": [
         "https://arbcentrix.com/",
@@ -512,8 +498,7 @@
       ],
       "https://arbcentrix.com/tax": [
         "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services"
+        "https://arbcentrix.com/about"
       ],
       "https://arbcentrix.com/terms": [
         "https://arbcentrix.com/",
@@ -572,7 +557,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/trust-center",
         "https://arbcentrix.com/ystevie-ty"
@@ -634,7 +618,6 @@
         "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/recruitment-and-onboarding",
         "https://arbcentrix.com/remote-auditor",
-        "https://arbcentrix.com/services",
         "https://arbcentrix.com/tax",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/ystevie-ty"
@@ -1532,25 +1515,6 @@
         "https://arbcentrix.com/locations",
         "https://arbcentrix.com/careers",
         "https://arbcentrix.com/contact",
-        "https://arbcentrix.com/terms",
-        "https://arbcentrix.com/privacy-policy",
-        "https://arbcentrix.com/trust-center"
-      ],
-      "https://arbcentrix.com/services": [
-        "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/locations",
-        "https://arbcentrix.com/careers",
-        "https://arbcentrix.com/contact",
-        "https://arbcentrix.com/accounting",
-        "https://arbcentrix.com/audit",
-        "https://arbcentrix.com/tax",
-        "https://arbcentrix.com/digital-transformation",
-        "https://arbcentrix.com/go-to-market-strategy-and-business-development",
-        "https://arbcentrix.com/customer-care",
-        "https://arbcentrix.com/order-fulfillment-management",
-        "https://arbcentrix.com/recruitment-and-onboarding",
-        "https://arbcentrix.com/property-management",
         "https://arbcentrix.com/terms",
         "https://arbcentrix.com/privacy-policy",
         "https://arbcentrix.com/trust-center"
@@ -7286,106 +7250,135 @@
       "x_robots_tag": null
     },
     "https://arbcentrix.com/services": {
-      "build_assets": [
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/-QoWOp3daH_0X7sAFprvIex7MwxR7E3IeRBAwliiajM.SMCdiaCb.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/I84i5j3u1.B5IW7Ahn.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/PgJoQc1UQ.DyecK1D-.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/PgcRnnsPH.CCnH69Zr.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/Phosphor.eBJnpJyr.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/QPuqatBMT.D2ugKK8d.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/T3FsSbf9u.DZQhJjQH.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/VoINDuYpN.DrjnREfz.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/XPqUeXlXx.C8p973jv.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/c3NMhK3TX.Dqkan3kB.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/framer.rsCQZ30i.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/hL8cBIai3.BXXHFal-.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/motion.BTYlig46.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/oZ77SUWwq.ZvBGvujQ.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/oeb8Q8J2t.B8_0se67.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/react.-OqeatIi.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/rolldown-runtime.Bi-D_2cA.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/rt07ktq4E.BJ9gzPVp.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/script_main.DJEkMWJe.mjs",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/tqoARbCyl.DpODb01V.mjs"
-      ],
-      "canonicals": [
-        "https://arbcentrix.com/services"
-      ],
-      "empty_shell": false,
-      "error": null,
-      "etag": "\"70e13928647b40b4d792808bbc843a3f\"",
-      "external_links": [
-        "https://calendly.com/arbcentrix/schedule-a-consultation",
-        "https://www.instagram.com/arbcentrix",
-        "https://ph.linkedin.com/company/arbcentrix"
-      ],
-      "final_url": "https://arbcentrix.com/services",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='arbcentrix.com', port=443): Read timed out. (read timeout=30)",
+      "etag": null,
+      "final_url": null,
       "fingerprint": {
         "fields": {
-          "canonicals": "2cbb176908dc61bc",
-          "h1": "995c7c9952fe7b95",
-          "h2": "4f53cda18c2baa0c",
-          "has_booking": "b5bea41b6c623f7c",
-          "has_form": "fcbcf165908dd18a",
-          "internal_links": "b853e8e4252f47ac",
-          "meta_description": "f575669b44ce6fa3",
+          "canonicals": "74234e98afe7498f",
+          "h1": "74234e98afe7498f",
+          "h2": "74234e98afe7498f",
+          "has_booking": "74234e98afe7498f",
+          "has_form": "74234e98afe7498f",
+          "internal_links": "74234e98afe7498f",
+          "meta_description": "74234e98afe7498f",
           "redirects": "4f53cda18c2baa0c",
-          "robots_meta": "fc30e8054aae13dc",
-          "status": "27badc983df1780b",
-          "title": "709b2ca15557ce6c",
-          "tracking_ids": "149fe0b1dbb27f56",
-          "word_count": "88b54564b232405a",
+          "robots_meta": "74234e98afe7498f",
+          "status": "74234e98afe7498f",
+          "title": "74234e98afe7498f",
+          "tracking_ids": "74234e98afe7498f",
+          "word_count": "74234e98afe7498f",
           "x_robots_tag": "74234e98afe7498f"
         },
-        "hash": "ba9b4742c232d282"
+        "hash": "50f34183db60fc0c"
       },
-      "h1": [
-        "Our Services",
-        "Increase capacity without operational risk"
-      ],
-      "h2": [],
-      "has_booking": true,
-      "has_form": false,
       "in_sitemap": true,
-      "internal_links": [
-        "https://arbcentrix.com/",
-        "https://arbcentrix.com/about",
-        "https://arbcentrix.com/services",
-        "https://arbcentrix.com/locations",
-        "https://arbcentrix.com/careers",
-        "https://arbcentrix.com/contact",
-        "https://arbcentrix.com/accounting",
-        "https://arbcentrix.com/audit",
-        "https://arbcentrix.com/tax",
-        "https://arbcentrix.com/digital-transformation",
-        "https://arbcentrix.com/go-to-market-strategy-and-business-development",
-        "https://arbcentrix.com/customer-care",
-        "https://arbcentrix.com/order-fulfillment-management",
-        "https://arbcentrix.com/recruitment-and-onboarding",
-        "https://arbcentrix.com/property-management",
-        "https://arbcentrix.com/terms",
-        "https://arbcentrix.com/privacy-policy",
-        "https://arbcentrix.com/trust-center"
-      ],
-      "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
-      "meta_description": "Accounting, audit, tax, property management, customer care, fulfillment, recruitment and go-to-market teams embedded in your operations.",
-      "noindex": false,
-      "not_modified": true,
+      "last_modified": null,
+      "last_ok": {
+        "build_assets": [
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/-QoWOp3daH_0X7sAFprvIex7MwxR7E3IeRBAwliiajM.SMCdiaCb.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/I84i5j3u1.B5IW7Ahn.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/PgJoQc1UQ.DyecK1D-.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/PgcRnnsPH.CCnH69Zr.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/Phosphor.eBJnpJyr.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/QPuqatBMT.D2ugKK8d.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/T3FsSbf9u.DZQhJjQH.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/VoINDuYpN.DrjnREfz.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/XPqUeXlXx.C8p973jv.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/c3NMhK3TX.Dqkan3kB.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/framer.rsCQZ30i.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/hL8cBIai3.BXXHFal-.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/motion.BTYlig46.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/oZ77SUWwq.ZvBGvujQ.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/oeb8Q8J2t.B8_0se67.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/react.-OqeatIi.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/rolldown-runtime.Bi-D_2cA.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/rt07ktq4E.BJ9gzPVp.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/script_main.DJEkMWJe.mjs",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/tqoARbCyl.DpODb01V.mjs"
+        ],
+        "canonicals": [
+          "https://arbcentrix.com/services"
+        ],
+        "empty_shell": false,
+        "error": null,
+        "etag": "\"70e13928647b40b4d792808bbc843a3f\"",
+        "external_links": [
+          "https://calendly.com/arbcentrix/schedule-a-consultation",
+          "https://www.instagram.com/arbcentrix",
+          "https://ph.linkedin.com/company/arbcentrix"
+        ],
+        "final_url": "https://arbcentrix.com/services",
+        "fingerprint": {
+          "fields": {
+            "canonicals": "2cbb176908dc61bc",
+            "h1": "995c7c9952fe7b95",
+            "h2": "4f53cda18c2baa0c",
+            "has_booking": "b5bea41b6c623f7c",
+            "has_form": "fcbcf165908dd18a",
+            "internal_links": "b853e8e4252f47ac",
+            "meta_description": "f575669b44ce6fa3",
+            "redirects": "4f53cda18c2baa0c",
+            "robots_meta": "fc30e8054aae13dc",
+            "status": "27badc983df1780b",
+            "title": "709b2ca15557ce6c",
+            "tracking_ids": "149fe0b1dbb27f56",
+            "word_count": "88b54564b232405a",
+            "x_robots_tag": "74234e98afe7498f"
+          },
+          "hash": "ba9b4742c232d282"
+        },
+        "h1": [
+          "Our Services",
+          "Increase capacity without operational risk"
+        ],
+        "h2": [],
+        "has_booking": true,
+        "has_form": false,
+        "in_sitemap": true,
+        "internal_links": [
+          "https://arbcentrix.com/",
+          "https://arbcentrix.com/about",
+          "https://arbcentrix.com/services",
+          "https://arbcentrix.com/locations",
+          "https://arbcentrix.com/careers",
+          "https://arbcentrix.com/contact",
+          "https://arbcentrix.com/accounting",
+          "https://arbcentrix.com/audit",
+          "https://arbcentrix.com/tax",
+          "https://arbcentrix.com/digital-transformation",
+          "https://arbcentrix.com/go-to-market-strategy-and-business-development",
+          "https://arbcentrix.com/customer-care",
+          "https://arbcentrix.com/order-fulfillment-management",
+          "https://arbcentrix.com/recruitment-and-onboarding",
+          "https://arbcentrix.com/property-management",
+          "https://arbcentrix.com/terms",
+          "https://arbcentrix.com/privacy-policy",
+          "https://arbcentrix.com/trust-center"
+        ],
+        "last_modified": "Mon, 14 Dec 2026 06:55:05 GMT",
+        "meta_description": "Accounting, audit, tax, property management, customer care, fulfillment, recruitment and go-to-market teams embedded in your operations.",
+        "noindex": false,
+        "not_modified": true,
+        "redirects": [],
+        "robots_meta": "max-image-preview:large",
+        "script_srcs": [
+          "https://events.framer.com/script?v=2",
+          "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/script_main.DJEkMWJe.mjs",
+          "https://calendly.com/assets/external/widget.js"
+        ],
+        "status": 200,
+        "title": "Outsourced Back-Office Services | Arbcentrix",
+        "tracking_ids": [
+          "GTM-N8DDS834"
+        ],
+        "url": "https://arbcentrix.com/services",
+        "word_count": 464,
+        "x_robots_tag": null
+      },
       "redirects": [],
-      "robots_meta": "max-image-preview:large",
-      "script_srcs": [
-        "https://events.framer.com/script?v=2",
-        "https://framerusercontent.com/sites/1IBzJKF4xI4BhNhY873MWJ/script_main.DJEkMWJe.mjs",
-        "https://calendly.com/assets/external/widget.js"
-      ],
-      "status": 200,
-      "title": "Outsourced Back-Office Services | Arbcentrix",
-      "tracking_ids": [
-        "GTM-N8DDS834"
-      ],
-      "url": "https://arbcentrix.com/services",
-      "word_count": 464,
-      "x_robots_tag": null
+      "status": null,
+      "url": "https://arbcentrix.com/services"
     },
     "https://arbcentrix.com/tax": {
       "build_assets": [
@@ -10047,11 +10040,26 @@
     "build_signature": "31bf079bda2a83d6",
     "build_signature_before": "31bf079bda2a83d6",
     "carried": 68,
-    "changed": {},
+    "changed": {
+      "https://arbcentrix.com/services": [
+        "canonicals",
+        "h1",
+        "h2",
+        "has_booking",
+        "has_form",
+        "internal_links",
+        "meta_description",
+        "robots_meta",
+        "status",
+        "title",
+        "tracking_ids",
+        "word_count"
+      ]
+    },
     "fetched": 15,
     "mode": "quiet",
     "new_pages": [],
-    "not_modified": 15,
+    "not_modified": 14,
     "reasons": [],
     "removed_pages": []
   }
