@@ -25,8 +25,9 @@
     "2026-12-23": "2026-12-26T22:13:40+00:00",
     "2026-12-24": "2026-12-27T22:44:10+00:00",
     "2026-12-25": "2026-12-28T22:13:36+00:00",
-    "2026-12-26": "2026-12-28T22:13:36+00:00",
-    "2026-12-27": "2026-12-28T22:13:36+00:00"
+    "2026-12-26": "2026-12-29T22:13:49+00:00",
+    "2026-12-27": "2026-12-29T22:13:49+00:00",
+    "2026-12-28": "2026-12-29T22:13:49+00:00"
   },
   "rows": [
     {
@@ -2245,15 +2246,6 @@
     },
     {
       "date": "2026-12-25",
-      "engagedSessions": 1,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-25",
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/about",
@@ -2438,6 +2430,15 @@
       "keyEvents": 0,
       "landingPage": "/ystevie-ty",
       "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-25",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
     },
@@ -2690,6 +2691,33 @@
       "keyEvents": 0,
       "landingPage": "/ystevie-ty",
       "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-28",
+      "engagedSessions": 3,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 10,
+      "totalUsers": 10
+    },
+    {
+      "date": "2026-12-28",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-28",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
     }
