@@ -26,8 +26,9 @@
     "2026-12-24": "2026-12-27T22:44:10+00:00",
     "2026-12-25": "2026-12-28T22:13:36+00:00",
     "2026-12-26": "2026-12-29T22:13:49+00:00",
-    "2026-12-27": "2026-12-29T22:13:49+00:00",
-    "2026-12-28": "2026-12-29T22:13:49+00:00"
+    "2026-12-27": "2026-12-30T22:13:50+00:00",
+    "2026-12-28": "2026-12-30T22:13:50+00:00",
+    "2026-12-29": "2026-12-30T22:13:50+00:00"
   },
   "rows": [
     {
@@ -2453,6 +2454,24 @@
     },
     {
       "date": "2026-12-26",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/insights/reinventing-the-partner-role",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-26",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/services",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-26",
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/",
@@ -2474,24 +2493,6 @@
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/contact",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-26",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/insights/reinventing-the-partner-role",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 1,
-      "totalUsers": 1
-    },
-    {
-      "date": "2026-12-26",
-      "engagedSessions": 0,
-      "keyEvents": 0,
-      "landingPage": "/services",
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
@@ -2720,6 +2721,60 @@
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "2026-12-29",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 10,
+      "totalUsers": 10
+    },
+    {
+      "date": "2026-12-29",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-29",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-29",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/case-study/business-case-scalable-back-office-optimization-for-u-s-based-telecom-retailer",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-29",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/insights/growth-shows-up-in-the-details",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-29",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/property-management",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 5,
+      "totalUsers": 5
     }
   ]
 }

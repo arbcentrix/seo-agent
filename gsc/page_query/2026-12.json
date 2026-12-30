@@ -23,9 +23,10 @@
     "2026-12-21": "2026-12-27T22:44:09+00:00",
     "2026-12-22": "2026-12-28T22:13:34+00:00",
     "2026-12-23": "2026-12-29T22:13:47+00:00",
-    "2026-12-24": "2026-12-29T22:13:47+00:00",
-    "2026-12-25": "2026-12-29T22:13:47+00:00",
-    "2026-12-26": "2026-12-29T22:13:47+00:00"
+    "2026-12-24": "2026-12-30T22:13:48+00:00",
+    "2026-12-25": "2026-12-30T22:13:48+00:00",
+    "2026-12-26": "2026-12-30T22:13:48+00:00",
+    "2026-12-27": "2026-12-30T22:13:48+00:00"
   },
   "rows": [
     {
@@ -1685,6 +1686,70 @@
       "query": "arq sme bdc"
     },
     {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 58,
+      "query": "bpo in centris"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 4,
+      "query": "savya financial center hiring"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/go-to-market-strategy-and-business-development",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-23",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 2,
+      "query": "arbcentrix philippines"
+    },
+    {
       "clicks": 1,
       "date": "2026-12-01",
       "impressions": 1,
@@ -1861,75 +1926,11 @@
       "query": "arbcentrix"
     },
     {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 58,
-      "query": "bpo in centris"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/about",
-      "position": 2,
-      "query": "arbcentrix philippines"
-    },
-    {
       "clicks": 1,
       "date": "2026-12-23",
       "impressions": 1,
       "page": "https://arbcentrix.com/careers",
       "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 4,
-      "query": "savya financial center hiring"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/go-to-market-strategy-and-business-development",
-      "position": 2,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/growth-marketing-officer",
-      "position": 2,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/locations",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-23",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/recruitment-and-onboarding",
-      "position": 2,
       "query": "arbcentrix philippines"
     },
     {
@@ -2203,6 +2204,22 @@
       "page": "https://arbcentrix.com/recruitment-and-onboarding",
       "position": 1,
       "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/audit",
+      "position": 8,
+      "query": "audit services philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-27",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/property-management",
+      "position": 40,
+      "query": "property management outsourcing philippines"
     }
   ]
 }
