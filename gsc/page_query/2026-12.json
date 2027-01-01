@@ -25,9 +25,10 @@
     "2026-12-23": "2026-12-29T22:13:47+00:00",
     "2026-12-24": "2026-12-30T22:13:48+00:00",
     "2026-12-25": "2026-12-31T22:13:45+00:00",
-    "2026-12-26": "2026-12-31T22:13:45+00:00",
-    "2026-12-27": "2026-12-31T22:13:45+00:00",
-    "2026-12-28": "2026-12-31T22:13:45+00:00"
+    "2026-12-26": "2027-01-01T22:13:37+00:00",
+    "2026-12-27": "2027-01-01T22:13:37+00:00",
+    "2026-12-28": "2027-01-01T22:13:37+00:00",
+    "2026-12-29": "2027-01-01T22:13:37+00:00"
   },
   "rows": [
     {
@@ -1751,6 +1752,182 @@
       "query": "arbcentrix philippines"
     },
     {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/accounting",
+      "position": 9,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/audit",
+      "position": 10,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/audit",
+      "position": 25,
+      "query": "which trusted audit firms support startups in the philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 4,
+      "query": "savya financial center hiring"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/case-study",
+      "position": 5,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/client-accounting-services",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/growth-marketing-officer",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/insights",
+      "position": 8,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/insights/data-driven-accounting",
+      "position": 11,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/loss-prevention",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/property-management",
+      "position": 49,
+      "query": "property management outsourcing philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/services",
+      "position": 1,
+      "query": "arbcentrix philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 4,
+      "page": "https://arbcentrix.com/",
+      "position": 30.5,
+      "query": "appcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-25",
+      "impressions": 6,
+      "page": "https://arbcentrix.com/",
+      "position": 53.83,
+      "query": "admerex solutions inc"
+    },
+    {
       "clicks": 1,
       "date": "2026-12-01",
       "impressions": 1,
@@ -1943,22 +2120,6 @@
       "query": "savya financial center hiring"
     },
     {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 6,
-      "page": "https://arbcentrix.com/",
-      "position": 53.83,
-      "query": "admerex solutions inc"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 4,
-      "page": "https://arbcentrix.com/",
-      "position": 30.5,
-      "query": "appcentrix"
-    },
-    {
       "clicks": 1,
       "date": "2026-12-25",
       "impressions": 1,
@@ -1967,172 +2128,12 @@
       "query": "arbcentrix"
     },
     {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/about",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/about",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/accounting",
-      "position": 9,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/audit",
-      "position": 10,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/audit",
-      "position": 25,
-      "query": "which trusted audit firms support startups in the philippines"
-    },
-    {
       "clicks": 1,
       "date": "2026-12-25",
       "impressions": 1,
       "page": "https://arbcentrix.com/careers",
       "position": 1,
       "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/careers",
-      "position": 4,
-      "query": "savya financial center hiring"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/case-study",
-      "position": 5,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/client-accounting-services",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/growth-marketing-officer",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/insights",
-      "position": 8,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/insights/data-driven-accounting",
-      "position": 11,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/locations",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/locations",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/loss-prevention",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/property-management",
-      "position": 49,
-      "query": "property management outsourcing philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/recruitment-and-onboarding",
-      "position": 1,
-      "query": "arbcentrix"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/recruitment-and-onboarding",
-      "position": 1,
-      "query": "arbcentrix philippines"
-    },
-    {
-      "clicks": 0,
-      "date": "2026-12-25",
-      "impressions": 1,
-      "page": "https://arbcentrix.com/services",
-      "position": 1,
-      "query": "arbcentrix philippines"
     },
     {
       "clicks": 1,
@@ -2309,6 +2310,70 @@
       "page": "https://arbcentrix.com/ystevie-ty",
       "position": 1,
       "query": "dennis ty"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/about",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/audit",
+      "position": 10,
+      "query": "audit services philippines"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/careers",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/digital-transformation",
+      "position": 2,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/it-services",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/locations",
+      "position": 1,
+      "query": "arbcentrix"
+    },
+    {
+      "clicks": 0,
+      "date": "2026-12-29",
+      "impressions": 1,
+      "page": "https://arbcentrix.com/recruitment-and-onboarding",
+      "position": 1,
+      "query": "arbcentrix"
     }
   ]
 }

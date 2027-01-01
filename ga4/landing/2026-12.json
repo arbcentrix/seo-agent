@@ -28,8 +28,9 @@
     "2026-12-26": "2026-12-29T22:13:49+00:00",
     "2026-12-27": "2026-12-30T22:13:50+00:00",
     "2026-12-28": "2026-12-31T22:13:46+00:00",
-    "2026-12-29": "2026-12-31T22:13:46+00:00",
-    "2026-12-30": "2026-12-31T22:13:46+00:00"
+    "2026-12-29": "2027-01-01T22:13:38+00:00",
+    "2026-12-30": "2027-01-01T22:13:38+00:00",
+    "2026-12-31": "2027-01-01T22:13:38+00:00"
   },
   "rows": [
     {
@@ -2698,15 +2699,6 @@
     },
     {
       "date": "2026-12-28",
-      "engagedSessions": 3,
-      "keyEvents": 0,
-      "landingPage": "/",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 10,
-      "totalUsers": 10
-    },
-    {
-      "date": "2026-12-28",
       "engagedSessions": 1,
       "keyEvents": 0,
       "landingPage": "/",
@@ -2722,6 +2714,15 @@
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "2026-12-28",
+      "engagedSessions": 3,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 10,
+      "totalUsers": 10
     },
     {
       "date": "2026-12-29",
@@ -2980,6 +2981,114 @@
       "engagedSessions": 0,
       "keyEvents": 0,
       "landingPage": "/ystevie-ty",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 9,
+      "totalUsers": 9
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 3,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 2,
+      "keyEvents": 0,
+      "landingPage": "/about",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 2,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/accounting",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/audit",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/careers",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/insights",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/services",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 1,
+      "keyEvents": 0,
+      "landingPage": "/services",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 2,
+      "totalUsers": 2
+    },
+    {
+      "date": "2026-12-31",
+      "engagedSessions": 0,
+      "keyEvents": 0,
+      "landingPage": "/tax",
       "sessionDefaultChannelGroup": "Direct",
       "sessions": 1,
       "totalUsers": 1
